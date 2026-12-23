@@ -1,0 +1,5 @@
+include LICENSE
+include THIRD_PARTY.md
+recursive-include third_party *.txt *.json *.diff
+include tools/prepare_renderer.py
+include tools/install.sh

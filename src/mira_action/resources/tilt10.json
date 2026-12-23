@@ -1,0 +1,55 @@
+{
+  "width": 320,
+  "height": 240,
+  "head": {
+    "center66": {
+      "position": [
+        0,
+        -0.4,
+        1.65
+      ],
+      "lookat": [
+        0,
+        -0.05,
+        0.88
+      ],
+      "focal_scale": 0.75
+    },
+    "center66_wide60": {
+      "position": [
+        0,
+        -0.4,
+        1.65
+      ],
+      "lookat": [
+        0,
+        -0.05,
+        0.88
+      ],
+      "focal_scale": 0.6
+    }
+  },
+  "wrist": {
+    "position": [
+      -0.04,
+      0,
+      0.24
+    ],
+    "lookat": [
+      0.06703684635564319,
+      0,
+      0
+    ],
+    "vertical_fov_deg": 55,
+    "links": {
+      "left_camera": "fl_link6",
+      "right_camera": "fr_link6"
+    }
+  },
+  "camera": {
+    "head_camera_type": "D435",
+    "wrist_camera_type": "D435",
+    "collect_head_camera": true,
+    "collect_wrist_camera": true
+  }
+}

@@ -1,0 +1,294 @@
+--- a/common/antialias.cu
++++ b/common/antialias.cu
+@@ -89,10 +89,21 @@
+             break;
+         idx.next();
+     }
+-    int* q = (int*)&p.evHash[idx.get()];
+-    int a = atomicCAS(q+2, 0, v);
+-    if (a != 0 && a != v)
+-        atomicCAS(q+3, 0, v);
++    if (p.stableTopology)
++    {
++        unsigned int* q = (unsigned int*)&p.evHash[idx.get()];
++        unsigned int value = (unsigned int)v;
++        unsigned int old = atomicMin(q+2, value);
++        if (old != value)
++            atomicMin(q+3, max(old, value));
++    }
++    else
++    {
++        int* q = (int*)&p.evHash[idx.get()];
++        int a = atomicCAS(q+2, 0, v);
++        if (a != 0 && a != v)
++            atomicCAS(q+3, 0, v);
++    }
+ }
+ 
+ static __device__ __forceinline__ int2 hash_find(const AntialiasKernelParams& p, uint64_t key)
+@@ -103,7 +114,7 @@
+         uint4 entry = p.evHash[idx.get()];
+         uint64_t k = ((uint64_t)entry.x) | (((uint64_t)entry.y) << 32);
+         if (k == key || k == 0)
+-            return make_int2((int)entry.z, (int)entry.w);
++            return make_int2(entry.z == 0xffffffffu ? 0 : (int)entry.z, entry.w == 0xffffffffu ? 0 : (int)entry.w);
+         idx.next();
+     }
+ }
+@@ -366,9 +377,9 @@
+                 float alpha = ds * (.5f - dc);
+                 const float* pColor0 = p.color + pixel0 * p.channels;
+                 const float* pColor1 = p.color + pixel1 * p.channels;
+-                float* pOutput = p.output + (alpha > 0.f ? pixel0 : pixel1) * p.channels;
++                double* pOutput = p.output + (alpha > 0.f ? pixel0 : pixel1) * p.channels;
+                 for (int i=0; i < p.channels; i++)
+-                    atomicAdd(&pOutput[i], alpha * (pColor1[i] - pColor0[i]));
++                    atomicAdd(&pOutput[i], (double)(alpha * (pColor1[i] - pColor0[i])));
+ 
+                 // Rewrite the work item's flags and alpha. Keep original px, py.
+                 unsigned int flags = pz << 16;
+@@ -387,7 +398,7 @@
+ __global__ void AntialiasGradKernel(const AntialiasKernelParams p)
+ {
+     // Temporary space for coalesced atomics.
+-    CA_DECLARE_TEMP(AA_GRAD_KERNEL_THREADS_PER_BLOCK);
++    // No fp32 warp partial reduction.
+     __shared__ int s_base; // Work counter communication across entire CTA.
+ 
+     int workCount = p.workBuffer[0].x;
+@@ -434,8 +445,8 @@
+             continue;
+ 
+         // Outgoing color gradients.
+-        float* pGrad0 = p.gradColor + pixel0 * p.channels;
+-        float* pGrad1 = p.gradColor + pixel1 * p.channels;
++        double* pGrad0 = p.gradColor + pixel0 * p.channels;
++        double* pGrad1 = p.gradColor + pixel1 * p.channels;
+ 
+         // Incoming color gradients.
+         const float* pDy = p.dy + (alpha > 0.f ? pixel0 : pixel1) * p.channels;
+@@ -456,8 +467,8 @@
+ 
+                 // Update color gradients. No coalescing because all have different targets.
+                 float v = alpha * dy;
+-                atomicAdd(&pGrad0[i], -v);
+-                atomicAdd(&pGrad1[i], v);
++                atomicAdd(&pGrad0[i], (double)(-v));
++                atomicAdd(&pGrad1[i], (double)v);
+             }
+         }
+ 
+@@ -547,12 +558,12 @@
+ 
+         // Initialize coalesced atomics. Match both triangle ID and edge index.
+         // Also note that some threads may be inactive.
+-        CA_SET_GROUP_MASK(tri ^ (di << 30), amask);
++        // fp64 global accumulation; no fp32 warp partial sum.
+ 
+         // Accumulate gradients.
+-        caAtomicAdd3_xyw(p.gradPos + 4 * vi1, gp1x, gp1y, gp1w);
+-        caAtomicAdd3_xyw(p.gradPos + 4 * vi2, gp2x, gp2y, gp2w);
+-    }
+-}
+-
+-//------------------------------------------------------------------------
++        atomicAdd(p.gradPos + 4 * vi1, (double)gp1x); atomicAdd(p.gradPos + 4 * vi1 + 1, (double)gp1y); atomicAdd(p.gradPos + 4 * vi1 + 3, (double)gp1w);
++        atomicAdd(p.gradPos + 4 * vi2, (double)gp2x); atomicAdd(p.gradPos + 4 * vi2 + 1, (double)gp2y); atomicAdd(p.gradPos + 4 * vi2 + 3, (double)gp2w);
++    }
++}
++
++//------------------------------------------------------------------------
+--- a/common/antialias.h
++++ b/common/antialias.h
+@@ -29,11 +29,12 @@
+     const float*    rasterOut;      // Incoming rasterizer output buffer.
+     const int*      tri;            // Incoming triangle buffer.
+     const float*    pos;            // Incoming position buffer.
+-    float*          output;         // Output buffer of forward kernel.
++    double*         output;         // Output buffer of forward kernel.
+     const float*    dy;             // Incoming gradients.
+-    float*          gradColor;      // Output buffer, color gradient.
+-    float*          gradPos;        // Output buffer, position gradient.
++    double*         gradColor;      // Output buffer, color gradient.
++    double*         gradPos;        // Output buffer, position gradient.
+     int4*           workBuffer;     // Buffer for storing intermediate work items. First item reserved for counters.
++    int             stableTopology; // Local diagnostic: canonical two smallest distinct neighbors.
+     uint4*          evHash;         // Edge-vertex hash.
+     int             allocTriangles; // Number of triangles accommodated by evHash. Always power of two.
+     int             numTriangles;   // Number of triangles.
+--- a/common/rasterize.cu
++++ b/common/rasterize.cu
+@@ -117,7 +117,7 @@
+ static __forceinline__ __device__ void RasterizeGradKernelTemplate(const RasterizeGradParams p)
+ {
+     // Temporary space for coalesced atomics.
+-    CA_DECLARE_TEMP(RAST_GRAD_MAX_KERNEL_BLOCK_WIDTH * RAST_GRAD_MAX_KERNEL_BLOCK_HEIGHT);
++    // Accumulate per-pixel fp32 contributions directly into fp64, no fp32 warp partial sum.
+ 
+     // Calculate pixel position.
+     int px = blockIdx.x * blockDim.x + threadIdx.x;
+@@ -164,7 +164,7 @@
+     }
+ 
+     // Initialize coalesced atomics.
+-    CA_SET_GROUP(triIdx);
++    // No warp coalescing; fp64 accumulation.
+ 
+     // Fetch vertex positions.
+     float4 p0 = ((float4*)p.pos)[vi0];
+@@ -264,9 +264,9 @@
+     }
+ 
+     // Accumulate using coalesced atomics.
+-    caAtomicAdd3_xyw(p.grad + 4 * vi0, gp0x, gp0y, gp0w);
+-    caAtomicAdd3_xyw(p.grad + 4 * vi1, gp1x, gp1y, gp1w);
+-    caAtomicAdd3_xyw(p.grad + 4 * vi2, gp2x, gp2y, gp2w);
++    atomicAdd(p.grad + 4 * vi0, (double)gp0x); atomicAdd(p.grad + 4 * vi0 + 1, (double)gp0y); atomicAdd(p.grad + 4 * vi0 + 3, (double)gp0w);
++    atomicAdd(p.grad + 4 * vi1, (double)gp1x); atomicAdd(p.grad + 4 * vi1 + 1, (double)gp1y); atomicAdd(p.grad + 4 * vi1 + 3, (double)gp1w);
++    atomicAdd(p.grad + 4 * vi2, (double)gp2x); atomicAdd(p.grad + 4 * vi2 + 1, (double)gp2y); atomicAdd(p.grad + 4 * vi2 + 3, (double)gp2w);
+ }
+ 
+ // Template specializations.
+--- a/common/rasterize.h
++++ b/common/rasterize.h
+@@ -47,7 +47,7 @@
+     const float*    out;            // Rasterizer output buffer.
+     const float*    dy;             // Incoming gradients of rasterizer output buffer.
+     const float*    ddb;            // Incoming gradients of bary diff output buffer.
+-    float*          grad;           // Outgoing position gradients.
++    double*         grad;           // Outgoing position gradients.
+     int             numTriangles;   // Number of triangles.
+     int             numVertices;    // Number of vertices.
+     int             width;          // Image width.
+--- a/torch/ops.py
++++ b/torch/ops.py
+@@ -98,7 +98,7 @@
+         logging.getLogger('nvdiffrast').warning("Warning: libGLEW is being loaded via LD_PRELOAD, and will probably conflict with the OpenGL plugin")
+ 
+     # Try to detect if a stray lock file is left in cache directory and show a warning. This sometimes happens on Windows if the build is interrupted at just the right moment.
+-    plugin_name = 'nvdiffrast_plugin' + ('_gl' if gl else '')
++    plugin_name = 'nvdiffrast_acc64_topology_probe_plugin' + ('_gl' if gl else '')
+     try:
+         lock_fn = os.path.join(torch.utils.cpp_extension._get_build_directory(plugin_name, False), 'lock')
+         if os.path.exists(lock_fn):
+--- a/torch/torch_antialias.cpp
++++ b/torch/torch_antialias.cpp
+@@ -22,7 +22,7 @@
+ //------------------------------------------------------------------------
+ // Topology hash construction.
+ 
+-TopologyHashWrapper antialias_construct_topology_hash(torch::Tensor tri)
++TopologyHashWrapper antialias_construct_topology_hash(torch::Tensor tri, bool stable_topology)
+ {
+     const at::cuda::OptionalCUDAGuard device_guard(device_of(tri));
+     cudaStream_t stream = at::cuda::getCurrentCUDAStream();
+@@ -47,6 +47,8 @@
+     // Construct the hash tensor and get pointer.
+     torch::TensorOptions opts = torch::TensorOptions().dtype(torch::kInt32).device(torch::kCUDA);
+     torch::Tensor ev_hash = torch::zeros({(uint64_t)p.allocTriangles * AA_HASH_ELEMENTS_PER_TRIANGLE(p.allocTriangles) * 4}, opts);
++    p.stableTopology = stable_topology ? 1 : 0;
++    if (stable_topology) ev_hash.view({-1, 4}).slice(1, 2, 4).fill_(-1);
+     p.evHash = (uint4*)(ev_hash.data_ptr<int>());
+ 
+     // Check alignment.
+@@ -120,10 +122,10 @@
+         p.allocTriangles <<= 1; // Must be power of two.
+ 
+     // Allocate output tensors.
+-    torch::Tensor out = color.detach().clone(); // Use color as base.
++    torch::Tensor out = color.detach().to(torch::kFloat64); // Use color as base.
+     torch::TensorOptions opts = torch::TensorOptions().dtype(torch::kFloat32).device(torch::kCUDA);
+     torch::Tensor work_buffer = torch::empty({p.n * p.width * p.height * 8 + 4}, opts); // 8 int for a maximum of two work items per pixel.
+-    p.output = out.data_ptr<float>();
++    p.output = out.data_ptr<double>();
+     p.workBuffer = (int4*)(work_buffer.data_ptr<float>());
+ 
+     // Clear the work counters.
+@@ -151,7 +153,7 @@
+     NVDR_CHECK_CUDA_ERROR(cudaLaunchKernel((void*)AntialiasFwdAnalysisKernel, numCTA * numSM, AA_ANALYSIS_KERNEL_THREADS_PER_BLOCK, args, 0, stream));
+ 
+     // Return results.
+-    return std::tuple<torch::Tensor, torch::Tensor>(out, work_buffer);
++    return std::tuple<torch::Tensor, torch::Tensor>(out.to(torch::kFloat32), work_buffer);
+ }
+ 
+ //------------------------------------------------------------------------
+@@ -214,10 +216,10 @@
+     p.yh = .5f * (float)p.height;
+ 
+     // Allocate output tensors.
+-    torch::Tensor grad_color = dy_.detach().clone(); // Use dy as base.
+-    torch::Tensor grad_pos = torch::zeros_like(pos);
+-    p.gradColor = grad_color.data_ptr<float>();
+-    p.gradPos = grad_pos.data_ptr<float>();
++    torch::Tensor grad_color = dy_.detach().to(torch::kFloat64); // Use dy as base.
++    torch::Tensor grad_pos = torch::zeros_like(pos, pos.options().dtype(torch::kFloat64));
++    p.gradColor = grad_color.data_ptr<double>();
++    p.gradPos = grad_pos.data_ptr<double>();
+ 
+     // Clear gradient kernel work counter.
+     NVDR_CHECK_CUDA_ERROR(cudaMemsetAsync(&p.workBuffer[0].y, 0, sizeof(int), stream));
+@@ -237,7 +239,7 @@
+     NVDR_CHECK_CUDA_ERROR(cudaLaunchKernel((void*)AntialiasGradKernel, numCTA * numSM, AA_GRAD_KERNEL_THREADS_PER_BLOCK, args, 0, stream));
+ 
+     // Return results.
+-    return std::tuple<torch::Tensor, torch::Tensor>(grad_color, grad_pos);
++    return std::tuple<torch::Tensor, torch::Tensor>(grad_color.to(torch::kFloat32), grad_pos.to(torch::kFloat32));
+ }
+ 
+ //------------------------------------------------------------------------
+--- a/torch/torch_bindings.cpp
++++ b/torch/torch_bindings.cpp
+@@ -34,7 +34,7 @@
+ OP_RETURN_TT        texture_grad_linear                 (torch::Tensor tex, torch::Tensor uv, torch::Tensor dy, int filter_mode, int boundary_mode);
+ OP_RETURN_TTV       texture_grad_linear_mipmap_nearest  (torch::Tensor tex, torch::Tensor uv, torch::Tensor dy, torch::Tensor uv_da, torch::Tensor mip_level_bias, TextureMipWrapper mip_wrapper, std::vector<torch::Tensor> mip_stack, int filter_mode, int boundary_mode);
+ OP_RETURN_TTTTV     texture_grad_linear_mipmap_linear   (torch::Tensor tex, torch::Tensor uv, torch::Tensor dy, torch::Tensor uv_da, torch::Tensor mip_level_bias, TextureMipWrapper mip_wrapper, std::vector<torch::Tensor> mip_stack, int filter_mode, int boundary_mode);
+-TopologyHashWrapper antialias_construct_topology_hash   (torch::Tensor tri);
++TopologyHashWrapper antialias_construct_topology_hash   (torch::Tensor tri, bool stable_topology);
+ OP_RETURN_TT        antialias_fwd                       (torch::Tensor color, torch::Tensor rast, torch::Tensor pos, torch::Tensor tri, TopologyHashWrapper topology_hash);
+ OP_RETURN_TT        antialias_grad                      (torch::Tensor color, torch::Tensor rast, torch::Tensor pos, torch::Tensor tri, torch::Tensor dy, torch::Tensor work_buffer);
+ 
+@@ -42,9 +42,9 @@
+ 
+ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
+     // State classes.
+-    pybind11::class_<RasterizeCRStateWrapper>(m, "RasterizeCRStateWrapper").def(pybind11::init<int>());
+-    pybind11::class_<TextureMipWrapper>(m, "TextureMipWrapper").def(pybind11::init<>());
+-    pybind11::class_<TopologyHashWrapper>(m, "TopologyHashWrapper");
++    pybind11::class_<RasterizeCRStateWrapper>(m, "RasterizeCRStateWrapper", pybind11::module_local()).def(pybind11::init<int>());
++    pybind11::class_<TextureMipWrapper>(m, "TextureMipWrapper", pybind11::module_local()).def(pybind11::init<>());
++    pybind11::class_<TopologyHashWrapper>(m, "TopologyHashWrapper", pybind11::module_local()).def_readonly("ev_hash", &TopologyHashWrapper::ev_hash);
+ 
+     // Plumbing to torch/c10 logging system.
+     m.def("get_log_level", [](void)     { return FLAGS_caffe2_log_level;  }, "get log level");
+@@ -65,7 +65,7 @@
+     m.def("texture_grad_linear",                &texture_grad_linear,                   "texture gradient op in linear mode");
+     m.def("texture_grad_linear_mipmap_nearest", &texture_grad_linear_mipmap_nearest,    "texture gradient op in linear-mipmap-nearest mode");
+     m.def("texture_grad_linear_mipmap_linear",  &texture_grad_linear_mipmap_linear,     "texture gradient op in linear-mipmap-linear mode");
+-    m.def("antialias_construct_topology_hash",  &antialias_construct_topology_hash,     "antialias topology hash construction");
++    m.def("antialias_construct_topology_hash", &antialias_construct_topology_hash, pybind11::arg("tri"), pybind11::arg("stable_topology") = true);
+     m.def("antialias_fwd",                      &antialias_fwd,                         "antialias forward op");
+     m.def("antialias_grad",                     &antialias_grad,                        "antialias gradient op");
+ }
+--- a/torch/torch_rasterize.cpp
++++ b/torch/torch_rasterize.cpp
+@@ -234,8 +234,8 @@
+     p.yo = 1.f / (float)p.height - 1.f;
+ 
+     // Allocate output tensor for position gradients.
+-    torch::Tensor grad = torch::zeros_like(pos);
+-    p.grad = grad.data_ptr<float>();
++    torch::Tensor grad = torch::zeros_like(pos, pos.options().dtype(torch::kFloat64));
++    p.grad = grad.data_ptr<double>();
+ 
+     // Verify that buffers are aligned to allow float2/float4 operations.
+     NVDR_CHECK(!((uintptr_t)p.pos & 15), "pos input tensor not aligned to float4");
+@@ -252,7 +252,7 @@
+     NVDR_CHECK_CUDA_ERROR(cudaLaunchKernel(func, gridSize, blockSize, args, 0, stream));
+ 
+     // Return the gradients.
+-    return grad;
++    return grad.to(torch::kFloat32);
+ }
+ 
+ // Version without derivatives.

@@ -1,0 +1,800 @@
+{"task": "adjust_bottle", "seed": 6800000, "episode": 0, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810000, "episode": 0, "camera": "center66", "instruction": "Pick the hammer with claw and smooth head up and hit the block"}
+{"task": "click_bell", "seed": 6820001, "episode": 1, "camera": "center66", "instruction": "Direct the right arm to click the lightweight bell with smooth surface's top."}
+{"task": "dump_bin_bigbin", "seed": 6830012, "episode": 12, "camera": "center66_wide60", "instruction": "Take the small bin for table waste and empty into big bin"}
+{"task": "lift_pot", "seed": 6850006, "episode": 6, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840000, "episode": 0, "camera": "center66", "instruction": "Pick up the hard black box for card deck and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860001, "episode": 1, "camera": "center66", "instruction": "Grab the golden brown food within wrapper and the golden crispy fries inside red box together, setting them on the medium beige plastic tray."}
+{"task": "place_can_basket", "seed": 6870001, "episode": 1, "camera": "center66", "instruction": "Use the left arm to place the can with gold logo design in the basket with rounded edges; the other arm lifts the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800003, "episode": 3, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810001, "episode": 1, "camera": "center66", "instruction": "Grab the hammer with black handle and hit the block."}
+{"task": "click_bell", "seed": 6820002, "episode": 2, "camera": "center66", "instruction": "Click the medium-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830013, "episode": 13, "camera": "center66_wide60", "instruction": "Pour the lightweight round tabletop trashbin into the big bin."}
+{"task": "lift_pot", "seed": 6850008, "episode": 8, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840001, "episode": 1, "camera": "center66", "instruction": "Lift the hard black box for card deck from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860002, "episode": 2, "camera": "center66", "instruction": "Grab the hamburg with white and orange and the hand-sized fries container, then set them on the flat brown serving tray"}
+{"task": "place_can_basket", "seed": 6870002, "episode": 2, "camera": "center66", "instruction": "Grab the red can with white top, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800005, "episode": 5, "camera": "center66", "instruction": "Grab the brown bottle from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810005, "episode": 5, "camera": "center66", "instruction": "Pick the silver hammer head and claw up and hit the block"}
+{"task": "click_bell", "seed": 6820003, "episode": 3, "camera": "center66", "instruction": "Use the right arm to press the blue bell with glossy finish's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830014, "episode": 14, "camera": "center66_wide60", "instruction": "Lift the gray trashbin for tabletop and transfer the contents."}
+{"task": "lift_pot", "seed": 6850010, "episode": 10, "camera": "center66", "instruction": "Hold the kitchenpot with two side handles firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840002, "episode": 2, "camera": "center66", "instruction": "Grab the black box with smooth surface and move it outward."}
+{"task": "place_burger_fries", "seed": 6860003, "episode": 3, "camera": "center66", "instruction": "Pick the small rectangular hamburg and the hand-sized fries container, place them on the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870005, "episode": 5, "camera": "center66", "instruction": "Use the left arm to pick up the light brown cylindrical can, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800006, "episode": 6, "camera": "center66", "instruction": "Use the right arm to grab the bottle with red screw cap upright"}
+{"task": "beat_block_hammer", "seed": 6810006, "episode": 6, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block."}
+{"task": "click_bell", "seed": 6820005, "episode": 5, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830022, "episode": 22, "camera": "center66_wide60", "instruction": "Take the plastic tiny trashbin for tables and empty into big bin"}
+{"task": "lift_pot", "seed": 6850011, "episode": 11, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot with both arms"}
+{"task": "move_playingcard_away", "seed": 6840003, "episode": 3, "camera": "center66", "instruction": "Grab the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860005, "episode": 5, "camera": "center66", "instruction": "Use both arms to place the small rectangular hamburg and the Golden fries in red carton box on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870007, "episode": 7, "camera": "center66", "instruction": "Use the left arm to pick up the small red soda can, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800008, "episode": 8, "camera": "center66", "instruction": "Use the right arm to grab the plastic soda bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810007, "episode": 7, "camera": "center66", "instruction": "Use the right arm to grab the hammer with black handle, beat the block."}
+{"task": "click_bell", "seed": 6820007, "episode": 7, "camera": "center66", "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830024, "episode": 24, "camera": "center66_wide60", "instruction": "Lift the portable gray speckled tabletrashbin and transfer the contents."}
+{"task": "lift_pot", "seed": 6850020, "episode": 20, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840004, "episode": 4, "camera": "center66", "instruction": "Pick up the rectangular playingcards case with patterns and move it outward."}
+{"task": "place_burger_fries", "seed": 6860007, "episode": 7, "camera": "center66", "instruction": "Grab the hamburg with uneven white surface and the golden fries in red holder together, setting them on the tray for carrying items."}
+{"task": "place_can_basket", "seed": 6870008, "episode": 8, "camera": "center66", "instruction": "Use the left arm to set the cylindrical can with bright colors in the yellow basket with open slots; another arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800010, "episode": 10, "camera": "center66", "instruction": "Use the right arm to grab the green plastic bottle with ridged bottom upright"}
+{"task": "beat_block_hammer", "seed": 6810009, "episode": 9, "camera": "center66", "instruction": "Pick the hammer with claw and smooth head up and hit the block"}
+{"task": "click_bell", "seed": 6820008, "episode": 8, "camera": "center66", "instruction": "Click the smooth metal bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830028, "episode": 28, "camera": "center66_wide60", "instruction": "Pick up the small bin for table waste, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850027, "episode": 27, "camera": "center66", "instruction": "Use both arms for the dark gray cooking kitchenpot"}
+{"task": "move_playingcard_away", "seed": 6840005, "episode": 5, "camera": "center66", "instruction": "Pick up the rectangular playingcards case with patterns and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860009, "episode": 9, "camera": "center66", "instruction": "Pick the hamburg with soft texture and the Crispy potato fries with red box, then place them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870010, "episode": 10, "camera": "center66", "instruction": "Grab the cylindrical can with smooth surface, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."}
+{"task": "adjust_bottle", "seed": 6800012, "episode": 12, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810010, "episode": 10, "camera": "center66", "instruction": "Use the hammer with black handle to strike the block"}
+{"task": "click_bell", "seed": 6820009, "episode": 9, "camera": "center66", "instruction": "Click the blue bell with glossy finish's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830037, "episode": 37, "camera": "center66_wide60", "instruction": "Pick up the lightweight round tabletop trashbin, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850034, "episode": 34, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges with both arms"}
+{"task": "move_playingcard_away", "seed": 6840006, "episode": 6, "camera": "center66", "instruction": "Lift the playingcards with red packaging from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860010, "episode": 10, "camera": "center66", "instruction": "Pick up the small rectangular hamburg and the golden crispy fries inside red box together, then drop on the smooth green tray"}
+{"task": "place_can_basket", "seed": 6870011, "episode": 11, "camera": "center66", "instruction": "Use the left arm to set the cylindrical can with smooth surface in the yellow basket with open slots; another arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800013, "episode": 13, "camera": "center66", "instruction": "Lift the green bottle with white label from the table using the left arm."}
+{"task": "beat_block_hammer", "seed": 6810011, "episode": 11, "camera": "center66", "instruction": "Pick the silver hammer head and claw up and hit the block"}
+{"task": "click_bell", "seed": 6820011, "episode": 11, "camera": "center66", "instruction": "Direct the right arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830040, "episode": 40, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin made of plastic and pour into big bin"}
+{"task": "lift_pot", "seed": 6850037, "episode": 37, "camera": "center66", "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840007, "episode": 7, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and relocate it."}
+{"task": "place_burger_fries", "seed": 6860011, "episode": 11, "camera": "center66", "instruction": "Use both arms to grab the small yellow-marked hamburg wrapper and the Crispy potato fries with red box and set them on the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870013, "episode": 13, "camera": "center66", "instruction": "Grab the gold and red soda can, put it in the basket with rounded edges, lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800015, "episode": 15, "camera": "center66", "instruction": "Pick up the green bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810012, "episode": 12, "camera": "center66", "instruction": "Use the silver hammer head and claw to strike the block"}
+{"task": "click_bell", "seed": 6820012, "episode": 12, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830044, "episode": 44, "camera": "center66_wide60", "instruction": "Lift the small smooth gray trashbin and transfer the contents."}
+{"task": "lift_pot", "seed": 6850039, "episode": 39, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840008, "episode": 8, "camera": "center66", "instruction": "Use the left arm to grab the hard black box for card deck and relocate it."}
+{"task": "place_burger_fries", "seed": 6860012, "episode": 12, "camera": "center66", "instruction": "Place the hamburg with white sides and the Red carton box fries crispy golden onto the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870014, "episode": 14, "camera": "center66", "instruction": "Grab the red can, drop it into the yellow basket with open slots, lift the yellow basket with open slots with another arm."}
+{"task": "adjust_bottle", "seed": 6800016, "episode": 16, "camera": "center66", "instruction": "Use the right arm to grab the bottle with red screw cap upright"}
+{"task": "beat_block_hammer", "seed": 6810013, "episode": 13, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with claw and smooth head."}
+{"task": "click_bell", "seed": 6820013, "episode": 13, "camera": "center66", "instruction": "Use the left arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830048, "episode": 48, "camera": "center66_wide60", "instruction": "Lift the small bin for table waste and empty it."}
+{"task": "lift_pot", "seed": 6850045, "episode": 45, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles using both arms"}
+{"task": "move_playingcard_away", "seed": 6840010, "episode": 10, "camera": "center66", "instruction": "Lift the gold text on playing cards box from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860014, "episode": 14, "camera": "center66", "instruction": "Pick up the hamburg with light brown top and the golden crispy fries inside red box and place them on the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870016, "episode": 16, "camera": "center66", "instruction": "Grab the can with red body and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800017, "episode": 17, "camera": "center66", "instruction": "Use the right arm to grab the green bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810014, "episode": 14, "camera": "center66", "instruction": "Use the right arm to grab the hammer with black handle, beat the block."}
+{"task": "click_bell", "seed": 6820014, "episode": 14, "camera": "center66", "instruction": "Click the top center of the smooth metal bell."}
+{"task": "dump_bin_bigbin", "seed": 6830053, "episode": 53, "camera": "center66_wide60", "instruction": "Take the compact tabletop trashbin and empty into big bin"}
+{"task": "lift_pot", "seed": 6850048, "episode": 48, "camera": "center66", "instruction": "Grab the dark gray cooking kitchenpot with both arms."}
+{"task": "move_playingcard_away", "seed": 6840011, "episode": 11, "camera": "center66", "instruction": "Pick up the rectangular playingcards pack and move it outward."}
+{"task": "place_burger_fries", "seed": 6860015, "episode": 15, "camera": "center66", "instruction": "Grab the small yellow-marked hamburg wrapper and the Crispy potato fries with red box together, setting them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870017, "episode": 17, "camera": "center66", "instruction": "Use the right arm to pick up the metal can fits easily in hand, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800019, "episode": 19, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810015, "episode": 15, "camera": "center66", "instruction": "Use the left arm to grab the hammer with black handle then beat block"}
+{"task": "click_bell", "seed": 6820015, "episode": 15, "camera": "center66", "instruction": "Click the medium-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830055, "episode": 55, "camera": "center66_wide60", "instruction": "Grab the compact tabletop trashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850055, "episode": 55, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges with both arms"}
+{"task": "move_playingcard_away", "seed": 6840012, "episode": 12, "camera": "center66", "instruction": "Use the left arm to grab the small packet of playingcards and relocate it."}
+{"task": "place_burger_fries", "seed": 6860016, "episode": 16, "camera": "center66", "instruction": "Pick the rectangular cardboard box for hamburg and the Red carton box fries crispy golden, place them on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870018, "episode": 18, "camera": "center66", "instruction": "Grab the cylindrical can with bright colors, put it in the oval basket with medium storage space, lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800020, "episode": 20, "camera": "center66", "instruction": "Pick up the green bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810016, "episode": 16, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820016, "episode": 16, "camera": "center66", "instruction": "Use the left arm to press the blue bell with glossy finish's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830057, "episode": 57, "camera": "center66_wide60", "instruction": "Take the rectangular light gray trash bin and empty into big bin"}
+{"task": "lift_pot", "seed": 6850057, "episode": 57, "camera": "center66", "instruction": "Grab the kitchenpot with two side handles with both arms."}
+{"task": "move_playingcard_away", "seed": 6840014, "episode": 14, "camera": "center66", "instruction": "Pick up the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860017, "episode": 17, "camera": "center66", "instruction": "Grab the cardboard hamburg box and the golden crispy fries inside red box together, setting them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870019, "episode": 19, "camera": "center66", "instruction": "Grab the red can and put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800021, "episode": 21, "camera": "center66", "instruction": "Use the right arm to grab the brown bottle"}
+{"task": "beat_block_hammer", "seed": 6810017, "episode": 17, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block."}
+{"task": "click_bell", "seed": 6820017, "episode": 17, "camera": "center66", "instruction": "Use the right arm to press the blue bell with glossy finish's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830061, "episode": 61, "camera": "center66_wide60", "instruction": "Grab the lightweight round tabletop trashbin and pour into big bin"}
+{"task": "lift_pot", "seed": 6850062, "episode": 62, "camera": "center66", "instruction": "Grab the gray kitchenpot with rounded edges with both arms."}
+{"task": "move_playingcard_away", "seed": 6840015, "episode": 15, "camera": "center66", "instruction": "Pick up the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860018, "episode": 18, "camera": "center66", "instruction": "Pick up the golden brown hamburg and the golden crispy fries inside red box and place them on the rectangular bright orange serving tray."}
+{"task": "place_can_basket", "seed": 6870020, "episode": 20, "camera": "center66", "instruction": "Pick the light brown cylindrical can, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800024, "episode": 24, "camera": "center66", "instruction": "Grab the green bottle from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810019, "episode": 19, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820018, "episode": 18, "camera": "center66", "instruction": "Click the medium-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830067, "episode": 67, "camera": "center66_wide60", "instruction": "Grab the small bin for table waste and pour the balls."}
+{"task": "lift_pot", "seed": 6850070, "episode": 70, "camera": "center66", "instruction": "Together lift the gray kitchenpot with rounded edges up"}
+{"task": "move_playingcard_away", "seed": 6840016, "episode": 16, "camera": "center66", "instruction": "Use the right arm to grab the rectangular playingcards case with patterns and relocate it."}
+{"task": "place_burger_fries", "seed": 6860019, "episode": 19, "camera": "center66", "instruction": "Use both arms to place the hamburg with white sides and the hand-sized fries container on the rectangular bright orange serving tray."}
+{"task": "place_can_basket", "seed": 6870021, "episode": 21, "camera": "center66", "instruction": "Grab the palm-sized red metal Coca-Cola can and put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800025, "episode": 25, "camera": "center66", "instruction": "Pick up the green bottle with white label using the left arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810021, "episode": 21, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820019, "episode": 19, "camera": "center66", "instruction": "Click the top center of the lightweight bell with smooth surface."}
+{"task": "dump_bin_bigbin", "seed": 6830068, "episode": 68, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour the balls."}
+{"task": "lift_pot", "seed": 6850074, "episode": 74, "camera": "center66", "instruction": "Together lift the kitchenpot with two side handles up"}
+{"task": "move_playingcard_away", "seed": 6840018, "episode": 18, "camera": "center66", "instruction": "Pick up the rectangular playingcards case with patterns and move it outward."}
+{"task": "place_burger_fries", "seed": 6860020, "episode": 20, "camera": "center66", "instruction": "Place the rectangular cardboard box for hamburg and the Crispy potato fries with red box onto the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870022, "episode": 22, "camera": "center66", "instruction": "Use the left arm to put the gold and red soda can in the medium-sized basket with perforated texture; the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800027, "episode": 27, "camera": "center66", "instruction": "Pick up the green bottle with white label using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810022, "episode": 22, "camera": "center66", "instruction": "Pick the hammer with claw and smooth head up and hit the block"}
+{"task": "click_bell", "seed": 6820020, "episode": 20, "camera": "center66", "instruction": "Find the palm-sized bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830072, "episode": 72, "camera": "center66_wide60", "instruction": "Grab the desktop tabletrashbin for small trash and pour balls."}
+{"task": "lift_pot", "seed": 6850076, "episode": 76, "camera": "center66", "instruction": "Use both arms to lift the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840019, "episode": 19, "camera": "center66", "instruction": "Grab the rectangular playingcards case with patterns and move it outward."}
+{"task": "place_burger_fries", "seed": 6860021, "episode": 21, "camera": "center66", "instruction": "Pick the rounded rectangular hamburg wrap and the Crispy potato fries with red box, place them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870023, "episode": 23, "camera": "center66", "instruction": "Grab the can with red body, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."}
+{"task": "adjust_bottle", "seed": 6800028, "episode": 28, "camera": "center66", "instruction": "Grab the plastic soda bottle from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810023, "episode": 23, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and hit the block"}
+{"task": "click_bell", "seed": 6820021, "episode": 21, "camera": "center66", "instruction": "Click the top center of the medium-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830077, "episode": 77, "camera": "center66_wide60", "instruction": "Grab the gray trashbin for tabletop and pour the balls."}
+{"task": "lift_pot", "seed": 6850077, "episode": 77, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840020, "episode": 20, "camera": "center66", "instruction": "Grab the gold text on playing cards box and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860022, "episode": 22, "camera": "center66", "instruction": "Use both arms to place the stackable hamburg box and the Red carton box fries crispy golden on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870024, "episode": 24, "camera": "center66", "instruction": "Grab the cylindrical can with bright colors, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800030, "episode": 30, "camera": "center66", "instruction": "Pick up the bottle with red screw cap carefully using the right arm"}
+{"task": "beat_block_hammer", "seed": 6810026, "episode": 26, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and hit the block."}
+{"task": "click_bell", "seed": 6820022, "episode": 22, "camera": "center66", "instruction": "Direct the left arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830079, "episode": 79, "camera": "center66_wide60", "instruction": "Take the small bin for table waste and empty into big bin"}
+{"task": "lift_pot", "seed": 6850080, "episode": 80, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges with both arms"}
+{"task": "move_playingcard_away", "seed": 6840021, "episode": 21, "camera": "center66", "instruction": "Pick up the small packet of playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860025, "episode": 25, "camera": "center66", "instruction": "Place the hamburg pack with printed details and the hand-sized fries container onto the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870028, "episode": 28, "camera": "center66", "instruction": "Grab the cylindrical can with bright colors, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800031, "episode": 31, "camera": "center66", "instruction": "Grab the brown bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810028, "episode": 28, "camera": "center66", "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block."}
+{"task": "click_bell", "seed": 6820024, "episode": 24, "camera": "center66", "instruction": "Use the right arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830084, "episode": 84, "camera": "center66_wide60", "instruction": "Take the small smooth gray trashbin and empty it."}
+{"task": "lift_pot", "seed": 6850091, "episode": 91, "camera": "center66", "instruction": "Use both arms for the dark gray cooking kitchenpot"}
+{"task": "move_playingcard_away", "seed": 6840022, "episode": 22, "camera": "center66", "instruction": "Grab the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860026, "episode": 26, "camera": "center66", "instruction": "Place the golden brown food within wrapper and the Crispy potato fries with red box onto the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870029, "episode": 29, "camera": "center66", "instruction": "Grab the small red soda can, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."}
+{"task": "adjust_bottle", "seed": 6800032, "episode": 32, "camera": "center66", "instruction": "Lift the brown bottle from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810029, "episode": 29, "camera": "center66", "instruction": "Use the right arm to pick up the hammer with black handle."}
+{"task": "click_bell", "seed": 6820025, "episode": 25, "camera": "center66", "instruction": "Click the top center of the blue bell with glossy finish."}
+{"task": "dump_bin_bigbin", "seed": 6830086, "episode": 86, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin for tabletop use and pour into big bin"}
+{"task": "lift_pot", "seed": 6850093, "episode": 93, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840023, "episode": 23, "camera": "center66", "instruction": "Use the right arm to grab the rectangular playingcards case with patterns and relocate it."}
+{"task": "place_burger_fries", "seed": 6860027, "episode": 27, "camera": "center66", "instruction": "Use both arms to place the small yellow-marked hamburg wrapper and the Red carton box fries crispy golden on the green tray."}
+{"task": "place_can_basket", "seed": 6870031, "episode": 31, "camera": "center66", "instruction": "Pick the red can, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800034, "episode": 34, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810030, "episode": 30, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820026, "episode": 26, "camera": "center66", "instruction": "Click the top center of the blue bell with glossy finish."}
+{"task": "dump_bin_bigbin", "seed": 6830088, "episode": 88, "camera": "center66_wide60", "instruction": "Take the small bin for table waste and empty it."}
+{"task": "lift_pot", "seed": 6850097, "episode": 97, "camera": "center66", "instruction": "Use both arms for the dark gray cooking kitchenpot"}
+{"task": "move_playingcard_away", "seed": 6840024, "episode": 24, "camera": "center66", "instruction": "Use the left arm to grab the rectangular red playingcards holder and relocate it."}
+{"task": "place_burger_fries", "seed": 6860029, "episode": 29, "camera": "center66", "instruction": "Grab the golden brown hamburg and the Crispy potato fries with red box, then set them on the smooth green tray"}
+{"task": "place_can_basket", "seed": 6870033, "episode": 33, "camera": "center66", "instruction": "Grab the light brown cylindrical can, put it in the oval basket with medium storage space, lift the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800035, "episode": 35, "camera": "center66", "instruction": "Use the left arm to grab the green plastic bottle with ridged bottom"}
+{"task": "beat_block_hammer", "seed": 6810031, "episode": 31, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820027, "episode": 27, "camera": "center66", "instruction": "Use the right arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830095, "episode": 95, "camera": "center66_wide60", "instruction": "Grab the lightweight round tabletop trashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850105, "episode": 105, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840026, "episode": 26, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards pack and relocate it."}
+{"task": "place_burger_fries", "seed": 6860030, "episode": 30, "camera": "center66", "instruction": "Grab the cardboard hamburg box and the hand-sized fries container together, setting them on the medium beige plastic tray."}
+{"task": "place_can_basket", "seed": 6870035, "episode": 35, "camera": "center66", "instruction": "Use the right arm to pick up the gold and red soda can, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800036, "episode": 36, "camera": "center66", "instruction": "Lift the green bottle from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810034, "episode": 34, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820028, "episode": 28, "camera": "center66", "instruction": "Use the right arm to press the medium-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830096, "episode": 96, "camera": "center66_wide60", "instruction": "Lift the lightweight round tabletop trashbin and empty it."}
+{"task": "lift_pot", "seed": 6850106, "episode": 106, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840027, "episode": 27, "camera": "center66", "instruction": "Use the left arm to grab the black box with smooth surface and relocate it."}
+{"task": "place_burger_fries", "seed": 6860032, "episode": 32, "camera": "center66", "instruction": "Pick the small rectangular hamburg and the hand-sized fries container, place them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870037, "episode": 37, "camera": "center66", "instruction": "Use the right arm to put the can with shiny smooth surface in the medium basket with smooth texture; the other arm lifts the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800037, "episode": 37, "camera": "center66", "instruction": "Grab the plastic soda bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810035, "episode": 35, "camera": "center66", "instruction": "Pick the silver hammer head and claw up and hit the block"}
+{"task": "click_bell", "seed": 6820029, "episode": 29, "camera": "center66", "instruction": "Click the bell with raised round top's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830100, "episode": 100, "camera": "center66_wide60", "instruction": "Pick up the little tabletrashbin with smooth texture and pour it."}
+{"task": "lift_pot", "seed": 6850108, "episode": 108, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840028, "episode": 28, "camera": "center66", "instruction": "Pick up the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860033, "episode": 33, "camera": "center66", "instruction": "Pick up the hamburg with uneven white surface and the Crispy potato fries with red box together, then drop on the beige tray with soft edges"}
+{"task": "place_can_basket", "seed": 6870039, "episode": 39, "camera": "center66", "instruction": "Use the left arm to pick up the palm-sized red metal Coca-Cola can, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800038, "episode": 38, "camera": "center66", "instruction": "Grab the plastic soda bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810036, "episode": 36, "camera": "center66", "instruction": "Use the right arm to grab the hammer with black handle then beat block"}
+{"task": "click_bell", "seed": 6820031, "episode": 31, "camera": "center66", "instruction": "Use the left arm to press the palm-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830101, "episode": 101, "camera": "center66_wide60", "instruction": "Lift the small smooth gray trashbin and transfer the contents."}
+{"task": "lift_pot", "seed": 6850109, "episode": 109, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840029, "episode": 29, "camera": "center66", "instruction": "Pick up the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860035, "episode": 35, "camera": "center66", "instruction": "Grab the golden brown food within wrapper and the hand-sized fries container, then set them on the beige tray with soft edges"}
+{"task": "place_can_basket", "seed": 6870040, "episode": 40, "camera": "center66", "instruction": "Use the right arm to put the can with gold logo design in the oval basket with medium storage space; the other arm lifts the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800039, "episode": 39, "camera": "center66", "instruction": "Use the right arm to grab the bottle with red screw cap head-up."}
+{"task": "beat_block_hammer", "seed": 6810037, "episode": 37, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820032, "episode": 32, "camera": "center66", "instruction": "Use the right arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830107, "episode": 107, "camera": "center66_wide60", "instruction": "Grab the portable gray speckled tabletrashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850110, "episode": 110, "camera": "center66", "instruction": "Use both arms for the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840030, "episode": 30, "camera": "center66", "instruction": "Use the right arm to grab the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860036, "episode": 36, "camera": "center66", "instruction": "Pick the cardboard hamburg container and the Crispy potato fries with red box, then place them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870041, "episode": 41, "camera": "center66", "instruction": "Use the left arm to put the small aluminum can in the yellow rectangular basket with dual grips; the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800040, "episode": 40, "camera": "center66", "instruction": "Use the right arm to grab the green bottle with white label"}
+{"task": "beat_block_hammer", "seed": 6810038, "episode": 38, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820033, "episode": 33, "camera": "center66", "instruction": "Direct the left arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830109, "episode": 109, "camera": "center66_wide60", "instruction": "Lift the rectangular plastic bin and transfer the contents."}
+{"task": "lift_pot", "seed": 6850120, "episode": 120, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot with both arms"}
+{"task": "move_playingcard_away", "seed": 6840031, "episode": 31, "camera": "center66", "instruction": "Use the left arm to grab the small box for playingcards and relocate it."}
+{"task": "place_burger_fries", "seed": 6860037, "episode": 37, "camera": "center66", "instruction": "Pick the rectangular cardboard box for hamburg and the Golden fries in red carton box, then place them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870043, "episode": 43, "camera": "center66", "instruction": "Grab the can with gold logo design and put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800042, "episode": 42, "camera": "center66", "instruction": "Grab the plastic soda bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810041, "episode": 41, "camera": "center66", "instruction": "Use the left arm to pick up the silver hammer head and claw."}
+{"task": "click_bell", "seed": 6820034, "episode": 34, "camera": "center66", "instruction": "Use the left arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830112, "episode": 112, "camera": "center66_wide60", "instruction": "Pick up the plastic tiny trashbin for tables, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850121, "episode": 121, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840032, "episode": 32, "camera": "center66", "instruction": "Pick up the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860038, "episode": 38, "camera": "center66", "instruction": "Pick the small yellow-marked hamburg wrapper and the golden crispy fries inside red box, then place them on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870045, "episode": 45, "camera": "center66", "instruction": "Grab the cylindrical brown drink can with white markings, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800043, "episode": 43, "camera": "center66", "instruction": "Grab the bottle with red screw cap from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810042, "episode": 42, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820035, "episode": 35, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830114, "episode": 114, "camera": "center66_wide60", "instruction": "Take the rectangular light gray trash bin and empty it."}
+{"task": "lift_pot", "seed": 6850122, "episode": 122, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840033, "episode": 33, "camera": "center66", "instruction": "Grab the black box with smooth surface and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860039, "episode": 39, "camera": "center66", "instruction": "Use both arms to place the stackable hamburg box and the Crispy potato fries with red box on the medium-sized tray with rounded corners."}
+{"task": "place_can_basket", "seed": 6870046, "episode": 46, "camera": "center66", "instruction": "Use the left arm to set the gold and red soda can in the medium basket with smooth texture; another arm lifts the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800044, "episode": 44, "camera": "center66", "instruction": "Use the right arm to grab the green bottle with white label upright"}
+{"task": "beat_block_hammer", "seed": 6810043, "episode": 43, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head, beat the block."}
+{"task": "click_bell", "seed": 6820036, "episode": 36, "camera": "center66", "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830117, "episode": 117, "camera": "center66_wide60", "instruction": "Pick up the lightweight round tabletop trashbin and pour it."}
+{"task": "lift_pot", "seed": 6850131, "episode": 131, "camera": "center66", "instruction": "Hold the gray kitchenpot with rounded edges firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840034, "episode": 34, "camera": "center66", "instruction": "Grab the rectangular playingcards pack and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860041, "episode": 41, "camera": "center66", "instruction": "Pick up the compact hamburg box and the Red carton box fries crispy golden together, then drop on the smooth green tray"}
+{"task": "place_can_basket", "seed": 6870048, "episode": 48, "camera": "center66", "instruction": "Grab the can with gold logo design and put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800045, "episode": 45, "camera": "center66", "instruction": "Lift the bottle with red screw cap from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810044, "episode": 44, "camera": "center66", "instruction": "Grab the hammer with black handle and hit the block."}
+{"task": "click_bell", "seed": 6820037, "episode": 37, "camera": "center66", "instruction": "Use the left arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830119, "episode": 119, "camera": "center66_wide60", "instruction": "Grab the small smooth gray trashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850133, "episode": 133, "camera": "center66", "instruction": "Use both arms to lift the gray kitchenpot with rounded edges"}
+{"task": "move_playingcard_away", "seed": 6840037, "episode": 37, "camera": "center66", "instruction": "Pick up the rectangular red playingcards holder and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860042, "episode": 42, "camera": "center66", "instruction": "Use both arms to grab the small rectangular hamburg and the golden fries in red holder and set them on the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870049, "episode": 49, "camera": "center66", "instruction": "Pick the hand-sized can with metallic finish, put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800046, "episode": 46, "camera": "center66", "instruction": "Use the right arm to grab the plastic soda bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810047, "episode": 47, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block."}
+{"task": "click_bell", "seed": 6820038, "episode": 38, "camera": "center66", "instruction": "Direct the left arm to click the bell with raised round top's top."}
+{"task": "dump_bin_bigbin", "seed": 6830120, "episode": 120, "camera": "center66_wide60", "instruction": "Pick up the tabletrashbin for holding small trash, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850136, "episode": 136, "camera": "center66", "instruction": "Grab the kitchenpot with two side handles with both arms."}
+{"task": "move_playingcard_away", "seed": 6840038, "episode": 38, "camera": "center66", "instruction": "Grab the rectangular playingcards case with patterns and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860045, "episode": 45, "camera": "center66", "instruction": "Pick the small rectangular hamburg and the golden crispy fries inside red box, then place them on the tray for carrying items."}
+{"task": "place_can_basket", "seed": 6870050, "episode": 50, "camera": "center66", "instruction": "Grab the gold and red soda can and put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800047, "episode": 47, "camera": "center66", "instruction": "Use the left arm to grab the brown bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810048, "episode": 48, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with black handle."}
+{"task": "click_bell", "seed": 6820039, "episode": 39, "camera": "center66", "instruction": "Click the smooth metal bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830122, "episode": 122, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin made of plastic and pour balls."}
+{"task": "lift_pot", "seed": 6850137, "episode": 137, "camera": "center66", "instruction": "Use both arms to lift the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840039, "episode": 39, "camera": "center66", "instruction": "Pick up the black box with smooth surface and move it outward."}
+{"task": "place_burger_fries", "seed": 6860046, "episode": 46, "camera": "center66", "instruction": "Place the golden brown hamburg and the Red carton box fries crispy golden onto the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870052, "episode": 52, "camera": "center66", "instruction": "Use the left arm to pick up the cylindrical brown drink can with white markings, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800048, "episode": 48, "camera": "center66", "instruction": "Pick up the plastic soda bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810050, "episode": 50, "camera": "center66", "instruction": "Use the left arm to pick up the silver hammer head and claw."}
+{"task": "click_bell", "seed": 6820040, "episode": 40, "camera": "center66", "instruction": "Click the top center of the palm-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830126, "episode": 126, "camera": "center66_wide60", "instruction": "Pour the portable gray speckled tabletrashbin into the big bin."}
+{"task": "lift_pot", "seed": 6850141, "episode": 141, "camera": "center66", "instruction": "Use both arms to lift the gray kitchenpot with rounded edges"}
+{"task": "move_playingcard_away", "seed": 6840040, "episode": 40, "camera": "center66", "instruction": "Pick up the black box with smooth surface and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860047, "episode": 47, "camera": "center66", "instruction": "Grab the cardboard hamburg container and the hand-sized fries container together, setting them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870053, "episode": 53, "camera": "center66", "instruction": "Use the left arm to set the lightweight cylindrical metal can in the medium-sized basket with perforated texture; another arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800049, "episode": 49, "camera": "center66", "instruction": "Grab the bottle with red screw cap on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810051, "episode": 51, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820041, "episode": 41, "camera": "center66", "instruction": "Click the top center of the medium-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830128, "episode": 128, "camera": "center66_wide60", "instruction": "Lift the portable gray speckled tabletrashbin and empty it."}
+{"task": "lift_pot", "seed": 6850142, "episode": 142, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840041, "episode": 41, "camera": "center66", "instruction": "Pick up the rectangular playingcards pack and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860048, "episode": 48, "camera": "center66", "instruction": "Grab the golden brown food within wrapper and the Golden fries in red carton box together, setting them on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870054, "episode": 54, "camera": "center66", "instruction": "Use the left arm to pick up the can with shiny smooth surface, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800050, "episode": 50, "camera": "center66", "instruction": "Pick up the green bottle with white label using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810052, "episode": 52, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820042, "episode": 42, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830139, "episode": 139, "camera": "center66_wide60", "instruction": "Lift the tabletrashbin made of plastic and transfer the contents."}
+{"task": "lift_pot", "seed": 6850144, "episode": 144, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840042, "episode": 42, "camera": "center66", "instruction": "Grab the small packet of playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860049, "episode": 49, "camera": "center66", "instruction": "Pick up the rectangular cardboard box for hamburg and the golden crispy fries inside red box, then place on the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870055, "episode": 55, "camera": "center66", "instruction": "Use the right arm to set the red can with white top in the yellow basket with open slots; another arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800051, "episode": 51, "camera": "center66", "instruction": "Pick up the bottle with red screw cap using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810053, "episode": 53, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820043, "episode": 43, "camera": "center66", "instruction": "Use the right arm to press the medium-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830140, "episode": 140, "camera": "center66_wide60", "instruction": "Pick up the tabletrashbin for tabletop use and pour it."}
+{"task": "lift_pot", "seed": 6850146, "episode": 146, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot with both arms"}
+{"task": "move_playingcard_away", "seed": 6840043, "episode": 43, "camera": "center66", "instruction": "Use the right arm to grab the small packet of playingcards and relocate it."}
+{"task": "place_burger_fries", "seed": 6860050, "episode": 50, "camera": "center66", "instruction": "Pick up the cardboard hamburg container and the golden crispy fries inside red box together, then drop on the beige tray with soft edges"}
+{"task": "place_can_basket", "seed": 6870057, "episode": 57, "camera": "center66", "instruction": "Use the right arm to pick up the small red soda can, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800052, "episode": 52, "camera": "center66", "instruction": "Grab the plastic soda bottle from the table with the left arm"}
+{"task": "beat_block_hammer", "seed": 6810054, "episode": 54, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820044, "episode": 44, "camera": "center66", "instruction": "Use the right arm to press the blue bell with glossy finish's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830145, "episode": 145, "camera": "center66_wide60", "instruction": "Pick up the lightweight round tabletop trashbin, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850147, "episode": 147, "camera": "center66", "instruction": "Use both arms to lift the gray kitchenpot with rounded edges"}
+{"task": "move_playingcard_away", "seed": 6840044, "episode": 44, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards case with patterns and relocate it."}
+{"task": "place_burger_fries", "seed": 6860051, "episode": 51, "camera": "center66", "instruction": "Place the rectangular cardboard box for hamburg and the Red carton box fries crispy golden onto the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870059, "episode": 59, "camera": "center66", "instruction": "Grab the cylindrical brown drink can with white markings, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800053, "episode": 53, "camera": "center66", "instruction": "Pick up the brown bottle carefully using the right arm"}
+{"task": "beat_block_hammer", "seed": 6810056, "episode": 56, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head, beat the block."}
+{"task": "click_bell", "seed": 6820045, "episode": 45, "camera": "center66", "instruction": "Direct the right arm to click the lightweight bell with smooth surface's top."}
+{"task": "dump_bin_bigbin", "seed": 6830150, "episode": 150, "camera": "center66_wide60", "instruction": "Pour the small bin for table waste into the big bin."}
+{"task": "lift_pot", "seed": 6850148, "episode": 148, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot using both arms"}
+{"task": "move_playingcard_away", "seed": 6840045, "episode": 45, "camera": "center66", "instruction": "Grab the hard black box for card deck and move it outward."}
+{"task": "place_burger_fries", "seed": 6860052, "episode": 52, "camera": "center66", "instruction": "Pick up the hamburg with white and orange and the hand-sized fries container and place them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870061, "episode": 61, "camera": "center66", "instruction": "Grab the red can and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800055, "episode": 55, "camera": "center66", "instruction": "Lift the brown bottle from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810058, "episode": 58, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block."}
+{"task": "click_bell", "seed": 6820046, "episode": 46, "camera": "center66", "instruction": "Direct the left arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830152, "episode": 152, "camera": "center66_wide60", "instruction": "Take the smooth plastic tabletrashbin and empty it."}
+{"task": "lift_pot", "seed": 6850149, "episode": 149, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles using both arms"}
+{"task": "move_playingcard_away", "seed": 6840046, "episode": 46, "camera": "center66", "instruction": "Grab the rectangular playingcards pack and move it outward."}
+{"task": "place_burger_fries", "seed": 6860053, "episode": 53, "camera": "center66", "instruction": "Pick the compact hamburg box and the golden fries in red holder, then place them on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870063, "episode": 63, "camera": "center66", "instruction": "Grab the can with shiny smooth surface, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800058, "episode": 58, "camera": "center66", "instruction": "Grab the plastic soda bottle from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810059, "episode": 59, "camera": "center66", "instruction": "Grab the hammer with black handle and hit the block"}
+{"task": "click_bell", "seed": 6820047, "episode": 47, "camera": "center66", "instruction": "Use the right arm to press the blue bell with glossy finish's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830154, "episode": 154, "camera": "center66_wide60", "instruction": "Lift the gray trashbin for tabletop and transfer the contents."}
+{"task": "lift_pot", "seed": 6850150, "episode": 150, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot with both arms"}
+{"task": "move_playingcard_away", "seed": 6840047, "episode": 47, "camera": "center66", "instruction": "Pick up the rectangular playingcards pack and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860054, "episode": 54, "camera": "center66", "instruction": "Grab the compact hamburg box and the golden fries in red holder, then set them on the beige tray with soft edges"}
+{"task": "place_can_basket", "seed": 6870064, "episode": 64, "camera": "center66", "instruction": "Grab the cylindrical can with smooth surface, drop it in the basket with rounded edges, and lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800059, "episode": 59, "camera": "center66", "instruction": "Pick up the plastic soda bottle carefully using the right arm"}
+{"task": "beat_block_hammer", "seed": 6810060, "episode": 60, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and strike the block"}
+{"task": "click_bell", "seed": 6820049, "episode": 49, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830161, "episode": 161, "camera": "center66_wide60", "instruction": "Lift the desktop tabletrashbin for small trash and empty it."}
+{"task": "lift_pot", "seed": 6850152, "episode": 152, "camera": "center66", "instruction": "Use both arms for the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840048, "episode": 48, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860055, "episode": 55, "camera": "center66", "instruction": "Grab the small yellow-marked hamburg wrapper and the Golden fries in red carton box together, setting them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870066, "episode": 66, "camera": "center66", "instruction": "Grab the cylindrical can with smooth surface, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800060, "episode": 60, "camera": "center66", "instruction": "Pick up the green bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810062, "episode": 62, "camera": "center66", "instruction": "Use the hammer with black handle to strike the block"}
+{"task": "click_bell", "seed": 6820050, "episode": 50, "camera": "center66", "instruction": "Direct the right arm to click the blue bell with glossy finish's top."}
+{"task": "dump_bin_bigbin", "seed": 6830167, "episode": 167, "camera": "center66_wide60", "instruction": "Lift the desktop tabletrashbin for small trash and transfer the contents."}
+{"task": "lift_pot", "seed": 6850154, "episode": 154, "camera": "center66", "instruction": "Together lift the dark gray cooking kitchenpot up"}
+{"task": "move_playingcard_away", "seed": 6840049, "episode": 49, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and relocate it."}
+{"task": "place_burger_fries", "seed": 6860056, "episode": 56, "camera": "center66", "instruction": "Use both arms to place the hamburg with uneven white surface and the golden fries in red holder on the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870067, "episode": 67, "camera": "center66", "instruction": "Use the left arm to put the rounded can with smooth printed surface in the medium-sized basket with perforated texture; the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800061, "episode": 61, "camera": "center66", "instruction": "Pick up the green bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810063, "episode": 63, "camera": "center66", "instruction": "Pick the hammer with black handle up and hit the block"}
+{"task": "click_bell", "seed": 6820052, "episode": 52, "camera": "center66", "instruction": "Click the top center of the medium-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830168, "episode": 168, "camera": "center66_wide60", "instruction": "Take the lightweight round tabletop trashbin and empty it."}
+{"task": "lift_pot", "seed": 6850155, "episode": 155, "camera": "center66", "instruction": "Hold the gray kitchenpot with rounded edges firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840050, "episode": 50, "camera": "center66", "instruction": "Grab the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860057, "episode": 57, "camera": "center66", "instruction": "Grab the golden brown hamburg and the golden crispy fries inside red box, then set them on the medium green tray for carrying"}
+{"task": "place_can_basket", "seed": 6870068, "episode": 68, "camera": "center66", "instruction": "Use the right arm to pick up the can with gold logo design, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800062, "episode": 62, "camera": "center66", "instruction": "Use the right arm to grab the bottle with red screw cap head-up."}
+{"task": "beat_block_hammer", "seed": 6810065, "episode": 65, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820053, "episode": 53, "camera": "center66", "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830169, "episode": 169, "camera": "center66_wide60", "instruction": "Take the small bin for table waste and empty it."}
+{"task": "lift_pot", "seed": 6850157, "episode": 157, "camera": "center66", "instruction": "Use both arms for the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840051, "episode": 51, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards pack and relocate it."}
+{"task": "place_burger_fries", "seed": 6860058, "episode": 58, "camera": "center66", "instruction": "Grab the compact hamburg box and the golden crispy fries inside red box, then set them on the smooth green tray"}
+{"task": "place_can_basket", "seed": 6870069, "episode": 69, "camera": "center66", "instruction": "Grab the red can, drop it in the medium basket with smooth texture, and lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800063, "episode": 63, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810067, "episode": 67, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block"}
+{"task": "click_bell", "seed": 6820054, "episode": 54, "camera": "center66", "instruction": "Click the bell with raised round top's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830171, "episode": 171, "camera": "center66_wide60", "instruction": "Lift the small bin for table waste and empty it."}
+{"task": "lift_pot", "seed": 6850161, "episode": 161, "camera": "center66", "instruction": "Together lift the gray kitchenpot with rounded edges up"}
+{"task": "move_playingcard_away", "seed": 6840052, "episode": 52, "camera": "center66", "instruction": "Grab the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860060, "episode": 60, "camera": "center66", "instruction": "Grab the hamburg with white and orange and the Crispy potato fries with red box, then set them on the rectangular bright orange serving tray"}
+{"task": "place_can_basket", "seed": 6870070, "episode": 70, "camera": "center66", "instruction": "Pick the gold and red soda can, put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800064, "episode": 64, "camera": "center66", "instruction": "Use the right arm to grab the brown bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810068, "episode": 68, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block."}
+{"task": "click_bell", "seed": 6820055, "episode": 55, "camera": "center66", "instruction": "Click the smooth metal bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830172, "episode": 172, "camera": "center66_wide60", "instruction": "Lift the plastic tiny trashbin for tables and empty it."}
+{"task": "lift_pot", "seed": 6850163, "episode": 163, "camera": "center66", "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840053, "episode": 53, "camera": "center66", "instruction": "Use the right arm to grab the small packet of playingcards and relocate it."}
+{"task": "place_burger_fries", "seed": 6860061, "episode": 61, "camera": "center66", "instruction": "Pick up the cardboard hamburg container and the Crispy potato fries with red box and place them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870071, "episode": 71, "camera": "center66", "instruction": "Use the left arm to set the cylindrical brown drink can with white markings in the medium-sized basket with perforated texture; another arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800065, "episode": 65, "camera": "center66", "instruction": "Use the left arm to grab the brown bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810069, "episode": 69, "camera": "center66", "instruction": "Use the left arm to pick up the silver hammer head and claw."}
+{"task": "click_bell", "seed": 6820056, "episode": 56, "camera": "center66", "instruction": "Click the lightweight bell with smooth surface's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830173, "episode": 173, "camera": "center66_wide60", "instruction": "Lift the tabletrashbin for tabletop use and empty it."}
+{"task": "lift_pot", "seed": 6850164, "episode": 164, "camera": "center66", "instruction": "Grab the kitchenpot with two side handles with both arms."}
+{"task": "move_playingcard_away", "seed": 6840054, "episode": 54, "camera": "center66", "instruction": "Grab the rectangular playingcards case with patterns and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860062, "episode": 62, "camera": "center66", "instruction": "Use both arms to grab the hamburg pack with printed details and the Crispy potato fries with red box and set them on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870072, "episode": 72, "camera": "center66", "instruction": "Grab the can with shiny smooth surface and put it in the yellow basket with open slots, then lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800067, "episode": 67, "camera": "center66", "instruction": "Pick up the bottle with red screw cap using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810070, "episode": 70, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820057, "episode": 57, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830178, "episode": 178, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour the balls."}
+{"task": "lift_pot", "seed": 6850168, "episode": 168, "camera": "center66", "instruction": "Use both arms to lift the gray kitchenpot with rounded edges"}
+{"task": "move_playingcard_away", "seed": 6840055, "episode": 55, "camera": "center66", "instruction": "Use the right arm to grab the gold text on playing cards box and relocate it."}
+{"task": "place_burger_fries", "seed": 6860063, "episode": 63, "camera": "center66", "instruction": "Grab the small yellow-marked hamburg wrapper and the Red carton box fries crispy golden together, setting them on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870073, "episode": 73, "camera": "center66", "instruction": "Grab the red can with white top and put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800068, "episode": 68, "camera": "center66", "instruction": "Pick up the green plastic bottle with ridged bottom from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810071, "episode": 71, "camera": "center66", "instruction": "Use the right arm to pick up the hammer with black handle."}
+{"task": "click_bell", "seed": 6820058, "episode": 58, "camera": "center66", "instruction": "Direct the right arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830179, "episode": 179, "camera": "center66_wide60", "instruction": "Grab the rectangular plastic bin and pour into big bin"}
+{"task": "lift_pot", "seed": 6850171, "episode": 171, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840056, "episode": 56, "camera": "center66", "instruction": "Pick up the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860064, "episode": 64, "camera": "center66", "instruction": "Use both arms to grab the rectangular cardboard box for hamburg and the golden crispy fries inside red box and set them on the green tray."}
+{"task": "place_can_basket", "seed": 6870074, "episode": 74, "camera": "center66", "instruction": "Use the right arm to pick up the rounded can with smooth printed surface, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800069, "episode": 69, "camera": "center66", "instruction": "Pick up the brown bottle carefully using the right arm"}
+{"task": "beat_block_hammer", "seed": 6810072, "episode": 72, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block."}
+{"task": "click_bell", "seed": 6820059, "episode": 59, "camera": "center66", "instruction": "Click the top center of the palm-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830180, "episode": 180, "camera": "center66_wide60", "instruction": "Take the desktop tabletrashbin for small trash and empty it."}
+{"task": "lift_pot", "seed": 6850174, "episode": 174, "camera": "center66", "instruction": "Use both arms for the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840057, "episode": 57, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860065, "episode": 65, "camera": "center66", "instruction": "Use both arms to place the rectangular cardboard box for hamburg and the golden fries in red holder on the green tray."}
+{"task": "place_can_basket", "seed": 6870075, "episode": 75, "camera": "center66", "instruction": "Pick the cylindrical can with smooth surface, put it in the yellow basket with open slots, then lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800070, "episode": 70, "camera": "center66", "instruction": "Use the left arm to grab the green plastic bottle with ridged bottom"}
+{"task": "beat_block_hammer", "seed": 6810073, "episode": 73, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820060, "episode": 60, "camera": "center66", "instruction": "Find the lightweight bell with smooth surface and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830182, "episode": 182, "camera": "center66_wide60", "instruction": "Take the gray trashbin for tabletop and empty into big bin"}
+{"task": "lift_pot", "seed": 6850176, "episode": 176, "camera": "center66", "instruction": "Use both arms to lift the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840058, "episode": 58, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and relocate it."}
+{"task": "place_burger_fries", "seed": 6860066, "episode": 66, "camera": "center66", "instruction": "Pick up the hamburg with curved surfaces and the Crispy potato fries with red box together, then drop on the flat brown serving tray"}
+{"task": "place_can_basket", "seed": 6870077, "episode": 77, "camera": "center66", "instruction": "Pick the red can, put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800071, "episode": 71, "camera": "center66", "instruction": "Pick up the bottle with red screw cap using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810076, "episode": 76, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block."}
+{"task": "click_bell", "seed": 6820061, "episode": 61, "camera": "center66", "instruction": "Click the top center of the smooth metal bell."}
+{"task": "dump_bin_bigbin", "seed": 6830183, "episode": 183, "camera": "center66_wide60", "instruction": "Pick up the small bin for table waste and pour it."}
+{"task": "lift_pot", "seed": 6850179, "episode": 179, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840059, "episode": 59, "camera": "center66", "instruction": "Pick up the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860067, "episode": 67, "camera": "center66", "instruction": "Grab the golden brown food within wrapper and the golden crispy fries inside red box together, setting them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870078, "episode": 78, "camera": "center66", "instruction": "Grab the cylindrical can with smooth surface, put it in the yellow basket with open slots, lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800072, "episode": 72, "camera": "center66", "instruction": "Lift the brown bottle from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810077, "episode": 77, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and hit the block."}
+{"task": "click_bell", "seed": 6820062, "episode": 62, "camera": "center66", "instruction": "Find the medium-sized bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830188, "episode": 188, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin for holding small trash and pour balls."}
+{"task": "lift_pot", "seed": 6850181, "episode": 181, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840060, "episode": 60, "camera": "center66", "instruction": "Lift the small box for playingcards from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860068, "episode": 68, "camera": "center66", "instruction": "Pick the small yellow-marked hamburg wrapper and the Red carton box fries crispy golden, then place them on the medium-sized tray with rounded corners."}
+{"task": "place_can_basket", "seed": 6870079, "episode": 79, "camera": "center66", "instruction": "Use the left arm to place the cylindrical can with bright colors in the oval basket with medium storage space; the other arm lifts the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800073, "episode": 73, "camera": "center66", "instruction": "Grab the bottle with red screw cap on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810078, "episode": 78, "camera": "center66", "instruction": "Grab the silver hammer head and claw and strike the block"}
+{"task": "click_bell", "seed": 6820063, "episode": 63, "camera": "center66", "instruction": "Click the bell with raised round top's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830193, "episode": 193, "camera": "center66_wide60", "instruction": "Pour the rectangular light gray trash bin into the big bin."}
+{"task": "lift_pot", "seed": 6850183, "episode": 183, "camera": "center66", "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840061, "episode": 61, "camera": "center66", "instruction": "Pick up the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860069, "episode": 69, "camera": "center66", "instruction": "Use both arms to place the palm-sized hamburg and the golden crispy fries inside red box on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870080, "episode": 80, "camera": "center66", "instruction": "Grab the light brown cylindrical can, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800075, "episode": 75, "camera": "center66", "instruction": "Pick up the brown bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810079, "episode": 79, "camera": "center66", "instruction": "Use the left arm to grab the hammer with black handle, beat the block."}
+{"task": "click_bell", "seed": 6820064, "episode": 64, "camera": "center66", "instruction": "Click the blue bell with glossy finish's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830195, "episode": 195, "camera": "center66_wide60", "instruction": "Take the tabletrashbin for holding small trash and empty it."}
+{"task": "lift_pot", "seed": 6850184, "episode": 184, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840062, "episode": 62, "camera": "center66", "instruction": "Pick up the hard black box for card deck and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860071, "episode": 71, "camera": "center66", "instruction": "Pick up the hamburg with soft texture and the hand-sized fries container and place them on the green tray."}
+{"task": "place_can_basket", "seed": 6870083, "episode": 83, "camera": "center66", "instruction": "Pick the cylindrical can with smooth surface, put it in the medium basket with smooth texture, then lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800076, "episode": 76, "camera": "center66", "instruction": "Grab the plastic soda bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810080, "episode": 80, "camera": "center66", "instruction": "Use the hammer with black handle to strike the block"}
+{"task": "click_bell", "seed": 6820066, "episode": 66, "camera": "center66", "instruction": "Click the top center of the medium-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830197, "episode": 197, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin made of plastic and pour into big bin"}
+{"task": "lift_pot", "seed": 6850185, "episode": 185, "camera": "center66", "instruction": "Together lift the gray kitchenpot with rounded edges up"}
+{"task": "move_playingcard_away", "seed": 6840063, "episode": 63, "camera": "center66", "instruction": "Grab the small packet of playingcards and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860072, "episode": 72, "camera": "center66", "instruction": "Pick the small rectangular hamburg and the golden crispy fries inside red box, place them on the green tray."}
+{"task": "place_can_basket", "seed": 6870084, "episode": 84, "camera": "center66", "instruction": "Grab the red can with white top, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800078, "episode": 78, "camera": "center66", "instruction": "Use the left arm to grab the green bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810081, "episode": 81, "camera": "center66", "instruction": "Use the hammer with claw and smooth head to strike the block"}
+{"task": "click_bell", "seed": 6820067, "episode": 67, "camera": "center66", "instruction": "Direct the right arm to click the lightweight bell with smooth surface's top."}
+{"task": "dump_bin_bigbin", "seed": 6830201, "episode": 201, "camera": "center66_wide60", "instruction": "Take the plastic tiny trashbin for tables and empty into big bin"}
+{"task": "lift_pot", "seed": 6850197, "episode": 197, "camera": "center66", "instruction": "Together lift the kitchenpot with two side handles up"}
+{"task": "move_playingcard_away", "seed": 6840064, "episode": 64, "camera": "center66", "instruction": "Use the left arm to grab the hard black box for card deck and relocate it."}
+{"task": "place_burger_fries", "seed": 6860073, "episode": 73, "camera": "center66", "instruction": "Use both arms to place the compact hamburg box and the Golden fries in red carton box on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870086, "episode": 86, "camera": "center66", "instruction": "Use the right arm to put the cylindrical can with smooth surface in the oval basket with medium storage space; the other arm lifts the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800079, "episode": 79, "camera": "center66", "instruction": "Pick up the bottle with red screw cap using the left arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810082, "episode": 82, "camera": "center66", "instruction": "Use the hammer with claw and smooth head to strike the block"}
+{"task": "click_bell", "seed": 6820068, "episode": 68, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830202, "episode": 202, "camera": "center66_wide60", "instruction": "Lift the little tabletrashbin with smooth texture and transfer the contents."}
+{"task": "lift_pot", "seed": 6850198, "episode": 198, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot using both arms"}
+{"task": "move_playingcard_away", "seed": 6840065, "episode": 65, "camera": "center66", "instruction": "Use the left arm to grab the gold text on playing cards box and move it outward."}
+{"task": "place_burger_fries", "seed": 6860074, "episode": 74, "camera": "center66", "instruction": "Use both arms to grab the hamburg with light brown top and the Golden fries in red carton box and set them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870087, "episode": 87, "camera": "center66", "instruction": "Grab the lightweight cylindrical metal can, put it in the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800080, "episode": 80, "camera": "center66", "instruction": "Pick up the green bottle with white label using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810083, "episode": 83, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and strike the block"}
+{"task": "click_bell", "seed": 6820069, "episode": 69, "camera": "center66", "instruction": "Click the top center of the smooth metal bell."}
+{"task": "dump_bin_bigbin", "seed": 6830206, "episode": 206, "camera": "center66_wide60", "instruction": "Take the rectangular light gray trash bin and empty into big bin"}
+{"task": "lift_pot", "seed": 6850200, "episode": 200, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840066, "episode": 66, "camera": "center66", "instruction": "Pick up the rectangular playingcards pack and move it outward."}
+{"task": "place_burger_fries", "seed": 6860076, "episode": 76, "camera": "center66", "instruction": "Pick the hamburg with uneven white surface and the Red carton box fries crispy golden, place them on the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870088, "episode": 88, "camera": "center66", "instruction": "Pick the red can with white top, put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800082, "episode": 82, "camera": "center66", "instruction": "Pick up the green plastic bottle with ridged bottom using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810084, "episode": 84, "camera": "center66", "instruction": "Grab the hammer with black handle and hit the block."}
+{"task": "click_bell", "seed": 6820070, "episode": 70, "camera": "center66", "instruction": "Use the right arm to press the smooth metal bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830207, "episode": 207, "camera": "center66_wide60", "instruction": "Lift the little tabletrashbin with smooth texture and transfer the contents."}
+{"task": "lift_pot", "seed": 6850202, "episode": 202, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840067, "episode": 67, "camera": "center66", "instruction": "Pick up the hard black box for card deck and move it outward."}
+{"task": "place_burger_fries", "seed": 6860077, "episode": 77, "camera": "center66", "instruction": "Place the cardboard hamburg container and the hand-sized fries container onto the rectangular tray with rounded edges."}
+{"task": "place_can_basket", "seed": 6870089, "episode": 89, "camera": "center66", "instruction": "Pick up the cylindrical can with smooth surface, place it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800083, "episode": 83, "camera": "center66", "instruction": "Use the right arm to grab the brown bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810085, "episode": 85, "camera": "center66", "instruction": "Use the right arm to pick up the hammer with black handle."}
+{"task": "click_bell", "seed": 6820071, "episode": 71, "camera": "center66", "instruction": "Click the top center of the smooth metal bell."}
+{"task": "dump_bin_bigbin", "seed": 6830210, "episode": 210, "camera": "center66_wide60", "instruction": "Lift the small smooth gray trashbin and empty it."}
+{"task": "lift_pot", "seed": 6850204, "episode": 204, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840068, "episode": 68, "camera": "center66", "instruction": "Grab the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860078, "episode": 78, "camera": "center66", "instruction": "Pick up the small rectangular hamburg and the hand-sized fries container and place them on the tray for carrying items."}
+{"task": "place_can_basket", "seed": 6870090, "episode": 90, "camera": "center66", "instruction": "Grab the gold and red soda can, drop it into the yellow basket with open slots, lift the yellow basket with open slots with another arm."}
+{"task": "adjust_bottle", "seed": 6800084, "episode": 84, "camera": "center66", "instruction": "Use the right arm to grab the green bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810087, "episode": 87, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820072, "episode": 72, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830211, "episode": 211, "camera": "center66_wide60", "instruction": "Grab the small bin for table waste and pour into big bin"}
+{"task": "lift_pot", "seed": 6850206, "episode": 206, "camera": "center66", "instruction": "Use both arms to lift the kitchenpot with two side handles"}
+{"task": "move_playingcard_away", "seed": 6840069, "episode": 69, "camera": "center66", "instruction": "Lift the playingcards with red packaging from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860079, "episode": 79, "camera": "center66", "instruction": "Use both arms to grab the golden brown food within wrapper and the Red carton box fries crispy golden and set them on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870091, "episode": 91, "camera": "center66", "instruction": "Use the left arm to place the hand-sized can with metallic finish in the medium-sized basket with perforated texture; the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800085, "episode": 85, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810088, "episode": 88, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head, beat the block."}
+{"task": "click_bell", "seed": 6820073, "episode": 73, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830216, "episode": 216, "camera": "center66_wide60", "instruction": "Grab the small smooth gray trashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850207, "episode": 207, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840070, "episode": 70, "camera": "center66", "instruction": "Use the left arm to grab the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860080, "episode": 80, "camera": "center66", "instruction": "Place the compact hamburg box and the golden fries in red holder onto the medium-sized tray with rounded corners."}
+{"task": "place_can_basket", "seed": 6870096, "episode": 96, "camera": "center66", "instruction": "Pick the metal can fits easily in hand, put it in the medium basket with smooth texture, then lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800086, "episode": 86, "camera": "center66", "instruction": "Use the left arm to grab the bottle with red screw cap upright"}
+{"task": "beat_block_hammer", "seed": 6810089, "episode": 89, "camera": "center66", "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block."}
+{"task": "click_bell", "seed": 6820075, "episode": 75, "camera": "center66", "instruction": "Direct the left arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830217, "episode": 217, "camera": "center66_wide60", "instruction": "Lift the desktop tabletrashbin for small trash and empty it."}
+{"task": "lift_pot", "seed": 6850208, "episode": 208, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840071, "episode": 71, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards pack and relocate it."}
+{"task": "place_burger_fries", "seed": 6860081, "episode": 81, "camera": "center66", "instruction": "Pick the golden brown food within wrapper and the Crispy potato fries with red box, then place them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870099, "episode": 99, "camera": "center66", "instruction": "Grab the can with shiny smooth surface, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800087, "episode": 87, "camera": "center66", "instruction": "Use the right arm to grab the green plastic bottle with ridged bottom"}
+{"task": "beat_block_hammer", "seed": 6810091, "episode": 91, "camera": "center66", "instruction": "Use the right arm to grab the hammer with black handle then beat block"}
+{"task": "click_bell", "seed": 6820077, "episode": 77, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830219, "episode": 219, "camera": "center66_wide60", "instruction": "Grab the portable gray speckled tabletrashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850214, "episode": 214, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840072, "episode": 72, "camera": "center66", "instruction": "Pick up the small packet of playingcards and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860082, "episode": 82, "camera": "center66", "instruction": "Place the palm-sized hamburg and the Golden fries in red carton box onto the rectangular bright orange serving tray."}
+{"task": "place_can_basket", "seed": 6870100, "episode": 100, "camera": "center66", "instruction": "Grab the can with gold logo design, drop it in the yellow basket with open slots, and lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800088, "episode": 88, "camera": "center66", "instruction": "Use the right arm to grab the green plastic bottle with ridged bottom"}
+{"task": "beat_block_hammer", "seed": 6810092, "episode": 92, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with black handle."}
+{"task": "click_bell", "seed": 6820078, "episode": 78, "camera": "center66", "instruction": "Direct the right arm to click the medium-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830220, "episode": 220, "camera": "center66_wide60", "instruction": "Grab the compact tabletop trashbin and pour into big bin"}
+{"task": "lift_pot", "seed": 6850216, "episode": 216, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840073, "episode": 73, "camera": "center66", "instruction": "Grab the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860083, "episode": 83, "camera": "center66", "instruction": "Place the cardboard hamburg box and the golden crispy fries inside red box onto the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870102, "episode": 102, "camera": "center66", "instruction": "Use the left arm to put the red can with white top in the basket with rounded edges; the other arm lifts the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800089, "episode": 89, "camera": "center66", "instruction": "Lift the brown bottle from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810093, "episode": 93, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with claw and smooth head."}
+{"task": "click_bell", "seed": 6820079, "episode": 79, "camera": "center66", "instruction": "Direct the right arm to click the medium-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830225, "episode": 225, "camera": "center66_wide60", "instruction": "Take the lightweight round tabletop trashbin and empty it."}
+{"task": "lift_pot", "seed": 6850218, "episode": 218, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840074, "episode": 74, "camera": "center66", "instruction": "Grab the rectangular playingcards case with patterns and move it outward."}
+{"task": "place_burger_fries", "seed": 6860084, "episode": 84, "camera": "center66", "instruction": "Pick the hamburg with curved surfaces and the Crispy potato fries with red box, place them on the green tray."}
+{"task": "place_can_basket", "seed": 6870105, "episode": 105, "camera": "center66", "instruction": "Use the right arm to put the can with red body in the yellow rectangular basket with dual grips; the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800090, "episode": 90, "camera": "center66", "instruction": "Grab the green bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810094, "episode": 94, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820080, "episode": 80, "camera": "center66", "instruction": "Use the right arm to press the palm-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830228, "episode": 228, "camera": "center66_wide60", "instruction": "Grab the portable gray speckled tabletrashbin and pour into big bin"}
+{"task": "lift_pot", "seed": 6850225, "episode": 225, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges with both arms"}
+{"task": "move_playingcard_away", "seed": 6840075, "episode": 75, "camera": "center66", "instruction": "Use the right arm to grab the rectangular playingcards pack and move it outward."}
+{"task": "place_burger_fries", "seed": 6860085, "episode": 85, "camera": "center66", "instruction": "Place the hamburg with soft texture and the hand-sized fries container onto the green tray."}
+{"task": "place_can_basket", "seed": 6870107, "episode": 107, "camera": "center66", "instruction": "Pick the red can, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800091, "episode": 91, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810095, "episode": 95, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with claw and smooth head."}
+{"task": "click_bell", "seed": 6820081, "episode": 81, "camera": "center66", "instruction": "Use the left arm to press the medium-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830229, "episode": 229, "camera": "center66_wide60", "instruction": "Pick up the rectangular light gray trash bin and pour it."}
+{"task": "lift_pot", "seed": 6850226, "episode": 226, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840076, "episode": 76, "camera": "center66", "instruction": "Grab the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860086, "episode": 86, "camera": "center66", "instruction": "Grab the golden brown food within wrapper and the golden crispy fries inside red box, then set them on the rectangular tray with rounded edges"}
+{"task": "place_can_basket", "seed": 6870108, "episode": 108, "camera": "center66", "instruction": "Pick the cylindrical can with bright colors, put it in the basket with rounded edges, then lift the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800092, "episode": 92, "camera": "center66", "instruction": "Use the right arm to grab the brown bottle"}
+{"task": "beat_block_hammer", "seed": 6810096, "episode": 96, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block."}
+{"task": "click_bell", "seed": 6820082, "episode": 82, "camera": "center66", "instruction": "Direct the right arm to click the palm-sized bell's top."}
+{"task": "dump_bin_bigbin", "seed": 6830230, "episode": 230, "camera": "center66_wide60", "instruction": "Grab the compact tabletop trashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850232, "episode": 232, "camera": "center66", "instruction": "Grab the gray kitchenpot with rounded edges with both arms."}
+{"task": "move_playingcard_away", "seed": 6840077, "episode": 77, "camera": "center66", "instruction": "Pick up the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860087, "episode": 87, "camera": "center66", "instruction": "Pick up the rectangular cardboard box for hamburg and the hand-sized fries container, then place on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870116, "episode": 116, "camera": "center66", "instruction": "Grab the red can, drop it into the yellow basket with open slots, lift the yellow basket with open slots with another arm."}
+{"task": "adjust_bottle", "seed": 6800093, "episode": 93, "camera": "center66", "instruction": "Lift the brown bottle from the table using the left arm."}
+{"task": "beat_block_hammer", "seed": 6810098, "episode": 98, "camera": "center66", "instruction": "Use the hammer with claw and smooth head to strike the block"}
+{"task": "click_bell", "seed": 6820083, "episode": 83, "camera": "center66", "instruction": "Click the smooth metal bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830231, "episode": 231, "camera": "center66_wide60", "instruction": "Grab the smooth plastic tabletrashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850236, "episode": 236, "camera": "center66", "instruction": "Hold the kitchenpot with two side handles firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840078, "episode": 78, "camera": "center66", "instruction": "Pick up the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860088, "episode": 88, "camera": "center66", "instruction": "Pick the compact hamburg box and the golden fries in red holder, then place them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870117, "episode": 117, "camera": "center66", "instruction": "Use the right arm to put the can with shiny smooth surface in the yellow rectangular basket with dual grips; the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800095, "episode": 95, "camera": "center66", "instruction": "Use the right arm to grab the plastic soda bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810100, "episode": 100, "camera": "center66", "instruction": "Use the right arm to grab the hammer with claw and smooth head then beat block"}
+{"task": "click_bell", "seed": 6820084, "episode": 84, "camera": "center66", "instruction": "Click the palm-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830232, "episode": 232, "camera": "center66_wide60", "instruction": "Pour the little tabletrashbin with smooth texture into the big bin."}
+{"task": "lift_pot", "seed": 6850237, "episode": 237, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840079, "episode": 79, "camera": "center66", "instruction": "Pick up the black box with smooth surface and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860089, "episode": 89, "camera": "center66", "instruction": "Pick up the hamburg with white sides and the golden fries in red holder, then place on the beige tray with soft edges."}
+{"task": "place_can_basket", "seed": 6870121, "episode": 121, "camera": "center66", "instruction": "Use the left arm to put the small red soda can in the medium basket with smooth texture; the other arm lifts the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800096, "episode": 96, "camera": "center66", "instruction": "Pick up the brown bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810102, "episode": 102, "camera": "center66", "instruction": "Use the hammer with black handle to strike the block"}
+{"task": "click_bell", "seed": 6820085, "episode": 85, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830233, "episode": 233, "camera": "center66_wide60", "instruction": "Take the smooth plastic tabletrashbin and empty it."}
+{"task": "lift_pot", "seed": 6850239, "episode": 239, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840080, "episode": 80, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards pack and relocate it."}
+{"task": "place_burger_fries", "seed": 6860090, "episode": 90, "camera": "center66", "instruction": "Pick up the small rectangular hamburg and the Crispy potato fries with red box and place them on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870123, "episode": 123, "camera": "center66", "instruction": "Use the left arm to set the small red soda can in the medium basket with smooth texture; another arm lifts the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800097, "episode": 97, "camera": "center66", "instruction": "Pick up the green plastic bottle with ridged bottom using the right arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810103, "episode": 103, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block"}
+{"task": "click_bell", "seed": 6820086, "episode": 86, "camera": "center66", "instruction": "Click the lightweight bell with smooth surface's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830239, "episode": 239, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour balls."}
+{"task": "lift_pot", "seed": 6850240, "episode": 240, "camera": "center66", "instruction": "Together lift the dark gray cooking kitchenpot up"}
+{"task": "move_playingcard_away", "seed": 6840081, "episode": 81, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards case with patterns and move it outward."}
+{"task": "place_burger_fries", "seed": 6860091, "episode": 91, "camera": "center66", "instruction": "Pick up the palm-sized hamburg and the golden fries in red holder and place them on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870125, "episode": 125, "camera": "center66", "instruction": "Use the right arm to put the hand-sized can with metallic finish in the oval basket with medium storage space; the other arm lifts the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800098, "episode": 98, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810105, "episode": 105, "camera": "center66", "instruction": "Grab the silver hammer head and claw and beat the block"}
+{"task": "click_bell", "seed": 6820087, "episode": 87, "camera": "center66", "instruction": "Click the top center of the blue bell with glossy finish."}
+{"task": "dump_bin_bigbin", "seed": 6830241, "episode": 241, "camera": "center66_wide60", "instruction": "Grab the lightweight round tabletop trashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850241, "episode": 241, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840082, "episode": 82, "camera": "center66", "instruction": "Pick up the rectangular playingcards case with patterns and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860092, "episode": 92, "camera": "center66", "instruction": "Pick up the cardboard hamburg box and the Golden fries in red carton box, then place on the medium beige plastic tray."}
+{"task": "place_can_basket", "seed": 6870126, "episode": 126, "camera": "center66", "instruction": "Grab the light brown cylindrical can, drop it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800099, "episode": 99, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle"}
+{"task": "beat_block_hammer", "seed": 6810106, "episode": 106, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820088, "episode": 88, "camera": "center66", "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830242, "episode": 242, "camera": "center66_wide60", "instruction": "Grab the portable gray speckled tabletrashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850243, "episode": 243, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840084, "episode": 84, "camera": "center66", "instruction": "Lift the small packet of playingcards from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860093, "episode": 93, "camera": "center66", "instruction": "Grab the cardboard hamburg container and the Red carton box fries crispy golden, then set them on the medium-sized tray with rounded corners"}
+{"task": "place_can_basket", "seed": 6870127, "episode": 127, "camera": "center66", "instruction": "Use the left arm to place the can with shiny smooth surface in the basket with rounded edges; the other arm lifts the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800100, "episode": 100, "camera": "center66", "instruction": "Lift the green plastic bottle with ridged bottom from the table using the left arm."}
+{"task": "beat_block_hammer", "seed": 6810109, "episode": 109, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820089, "episode": 89, "camera": "center66", "instruction": "Use the left arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830246, "episode": 246, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour into big bin"}
+{"task": "lift_pot", "seed": 6850245, "episode": 245, "camera": "center66", "instruction": "Grab the dark gray cooking kitchenpot with both arms."}
+{"task": "move_playingcard_away", "seed": 6840086, "episode": 86, "camera": "center66", "instruction": "Pick up the small packet of playingcards and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860094, "episode": 94, "camera": "center66", "instruction": "Place the hamburg with uneven white surface and the hand-sized fries container onto the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870128, "episode": 128, "camera": "center66", "instruction": "Use the left arm to place the small aluminum can in the yellow basket with open slots; the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800101, "episode": 101, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle head-up."}
+{"task": "beat_block_hammer", "seed": 6810110, "episode": 110, "camera": "center66", "instruction": "Grab the silver hammer head and claw and strike the block"}
+{"task": "click_bell", "seed": 6820090, "episode": 90, "camera": "center66", "instruction": "Click the medium-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830250, "episode": 250, "camera": "center66_wide60", "instruction": "Take the plastic tiny trashbin for tables and empty into big bin"}
+{"task": "lift_pot", "seed": 6850250, "episode": 250, "camera": "center66", "instruction": "Grab the kitchenpot with two side handles with both arms."}
+{"task": "move_playingcard_away", "seed": 6840087, "episode": 87, "camera": "center66", "instruction": "Pick up the rectangular red playingcards holder and move it outward."}
+{"task": "place_burger_fries", "seed": 6860095, "episode": 95, "camera": "center66", "instruction": "Pick the rectangular cardboard box for hamburg and the Red carton box fries crispy golden, then place them on the rectangular beige tray."}
+{"task": "place_can_basket", "seed": 6870129, "episode": 129, "camera": "center66", "instruction": "Use the left arm to place the small aluminum can in the yellow basket with open slots; the other arm lifts the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800102, "episode": 102, "camera": "center66", "instruction": "Grab the bottle with red screw cap from the table with the left arm"}
+{"task": "beat_block_hammer", "seed": 6810111, "episode": 111, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820091, "episode": 91, "camera": "center66", "instruction": "Click the medium-sized bell's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830254, "episode": 254, "camera": "center66_wide60", "instruction": "Grab the small bin for table waste and pour balls."}
+{"task": "lift_pot", "seed": 6850251, "episode": 251, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles using both arms"}
+{"task": "move_playingcard_away", "seed": 6840088, "episode": 88, "camera": "center66", "instruction": "Pick up the hard black box for card deck and move it outward."}
+{"task": "place_burger_fries", "seed": 6860096, "episode": 96, "camera": "center66", "instruction": "Use both arms to grab the hamburg with white and orange and the golden fries in red holder and set them on the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870130, "episode": 130, "camera": "center66", "instruction": "Pick up the can with shiny smooth surface, place it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800105, "episode": 105, "camera": "center66", "instruction": "Grab the green bottle with white label on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810112, "episode": 112, "camera": "center66", "instruction": "Use the left arm to pick up the hammer with claw and smooth head."}
+{"task": "click_bell", "seed": 6820092, "episode": 92, "camera": "center66", "instruction": "Find the bell with raised round top and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830261, "episode": 261, "camera": "center66_wide60", "instruction": "Take the plastic tiny trashbin for tables and empty it."}
+{"task": "lift_pot", "seed": 6850253, "episode": 253, "camera": "center66", "instruction": "Use both arms to lift the dark gray cooking kitchenpot"}
+{"task": "move_playingcard_away", "seed": 6840089, "episode": 89, "camera": "center66", "instruction": "Grab the gold text on playing cards box and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860098, "episode": 98, "camera": "center66", "instruction": "Use both arms to place the hamburg with curved surfaces and the Red carton box fries crispy golden on the rectangular bright orange serving tray."}
+{"task": "place_can_basket", "seed": 6870131, "episode": 131, "camera": "center66", "instruction": "Use the right arm to place the cylindrical can with smooth surface in the basket with rounded edges; the other arm lifts the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800106, "episode": 106, "camera": "center66", "instruction": "Pick up the plastic soda bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810114, "episode": 114, "camera": "center66", "instruction": "Use the left arm to grab the silver hammer head and claw then beat block"}
+{"task": "click_bell", "seed": 6820093, "episode": 93, "camera": "center66", "instruction": "Click the top center of the palm-sized bell."}
+{"task": "dump_bin_bigbin", "seed": 6830262, "episode": 262, "camera": "center66_wide60", "instruction": "Grab the small bin for table waste and pour into big bin"}
+{"task": "lift_pot", "seed": 6850254, "episode": 254, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840090, "episode": 90, "camera": "center66", "instruction": "Use the left arm to grab the rectangular playingcards case with patterns and relocate it."}
+{"task": "place_burger_fries", "seed": 6860099, "episode": 99, "camera": "center66", "instruction": "Pick up the compact hamburg box and the Golden fries in red carton box and place them on the medium green tray for carrying."}
+{"task": "place_can_basket", "seed": 6870132, "episode": 132, "camera": "center66", "instruction": "Grab the gold and red soda can, drop it in the medium basket with smooth texture, and lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800107, "episode": 107, "camera": "center66", "instruction": "Use the right arm to grab the green bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810115, "episode": 115, "camera": "center66", "instruction": "Grab the hammer with black handle and beat the block"}
+{"task": "click_bell", "seed": 6820094, "episode": 94, "camera": "center66", "instruction": "Direct the right arm to click the blue bell with glossy finish's top."}
+{"task": "dump_bin_bigbin", "seed": 6830263, "episode": 263, "camera": "center66_wide60", "instruction": "Lift the tabletrashbin for tabletop use and transfer the contents."}
+{"task": "lift_pot", "seed": 6850255, "episode": 255, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840091, "episode": 91, "camera": "center66", "instruction": "Grab the hard black box for card deck and move it outward."}
+{"task": "place_burger_fries", "seed": 6860100, "episode": 100, "camera": "center66", "instruction": "Pick up the cardboard hamburg container and the Crispy potato fries with red box, then place on the tray for carrying items."}
+{"task": "place_can_basket", "seed": 6870133, "episode": 133, "camera": "center66", "instruction": "Grab the cylindrical can with bright colors and put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800108, "episode": 108, "camera": "center66", "instruction": "Lift the green bottle with white label from the table using the right arm."}
+{"task": "beat_block_hammer", "seed": 6810116, "episode": 116, "camera": "center66", "instruction": "Use the right arm to pick up the hammer with claw and smooth head."}
+{"task": "click_bell", "seed": 6820096, "episode": 96, "camera": "center66", "instruction": "Click the bell with raised round top's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830264, "episode": 264, "camera": "center66_wide60", "instruction": "Grab the portable gray speckled tabletrashbin and pour balls."}
+{"task": "lift_pot", "seed": 6850260, "episode": 260, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840092, "episode": 92, "camera": "center66", "instruction": "Lift the rectangular red playingcards holder from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860101, "episode": 101, "camera": "center66", "instruction": "Use both arms to place the rectangular cardboard box for hamburg and the golden crispy fries inside red box on the flat brown serving tray."}
+{"task": "place_can_basket", "seed": 6870134, "episode": 134, "camera": "center66", "instruction": "Use the left arm to set the gold and red soda can in the oval basket with medium storage space; another arm lifts the oval basket with medium storage space."}
+{"task": "adjust_bottle", "seed": 6800109, "episode": 109, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle"}
+{"task": "beat_block_hammer", "seed": 6810119, "episode": 119, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and hit the block."}
+{"task": "click_bell", "seed": 6820098, "episode": 98, "camera": "center66", "instruction": "Click the bell with raised round top's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830267, "episode": 267, "camera": "center66_wide60", "instruction": "Lift the rectangular light gray trash bin and transfer the contents."}
+{"task": "lift_pot", "seed": 6850262, "episode": 262, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles using both arms"}
+{"task": "move_playingcard_away", "seed": 6840093, "episode": 93, "camera": "center66", "instruction": "Lift the rectangular red playingcards holder from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860102, "episode": 102, "camera": "center66", "instruction": "Pick the cardboard hamburg container and the golden fries in red holder, then place them on the green tray."}
+{"task": "place_can_basket", "seed": 6870136, "episode": 136, "camera": "center66", "instruction": "Grab the can with red body, put it in the medium basket with smooth texture, lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800110, "episode": 110, "camera": "center66", "instruction": "Pick up the plastic soda bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810121, "episode": 121, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820099, "episode": 99, "camera": "center66", "instruction": "Use the right arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830268, "episode": 268, "camera": "center66_wide60", "instruction": "Pour the small bin for table waste into the big bin."}
+{"task": "lift_pot", "seed": 6850263, "episode": 263, "camera": "center66", "instruction": "Hold the kitchenpot with two side handles firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840094, "episode": 94, "camera": "center66", "instruction": "Pick up the rectangular playingcards case with patterns and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860103, "episode": 103, "camera": "center66", "instruction": "Pick up the hamburg with soft texture and the Red carton box fries crispy golden together, then drop on the flat brown serving tray"}
+{"task": "place_can_basket", "seed": 6870137, "episode": 137, "camera": "center66", "instruction": "Grab the can with gold logo design, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm."}
+{"task": "adjust_bottle", "seed": 6800111, "episode": 111, "camera": "center66", "instruction": "Use the left arm to grab the green bottle with white label"}
+{"task": "beat_block_hammer", "seed": 6810122, "episode": 122, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head, beat the block."}
+{"task": "click_bell", "seed": 6820100, "episode": 100, "camera": "center66", "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830269, "episode": 269, "camera": "center66_wide60", "instruction": "Grab the small bin for table waste and pour the balls."}
+{"task": "lift_pot", "seed": 6850265, "episode": 265, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840095, "episode": 95, "camera": "center66", "instruction": "Pick up the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860104, "episode": 104, "camera": "center66", "instruction": "Pick up the cardboard hamburg box and the Crispy potato fries with red box together, then drop on the beige tray with soft edges"}
+{"task": "place_can_basket", "seed": 6870138, "episode": 138, "camera": "center66", "instruction": "Pick up the lightweight cylindrical metal can, place it in the yellow basket with open slots, then lift the yellow basket with open slots."}
+{"task": "adjust_bottle", "seed": 6800113, "episode": 113, "camera": "center66", "instruction": "Pick up the green bottle with white label using the left arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810123, "episode": 123, "camera": "center66", "instruction": "Grab the silver hammer head and claw and hit the block"}
+{"task": "click_bell", "seed": 6820102, "episode": 102, "camera": "center66", "instruction": "Use the left arm to press the smooth metal bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830271, "episode": 271, "camera": "center66_wide60", "instruction": "Pick up the small bin for table waste and pour it."}
+{"task": "lift_pot", "seed": 6850271, "episode": 271, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840096, "episode": 96, "camera": "center66", "instruction": "Grab the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860105, "episode": 105, "camera": "center66", "instruction": "Pick up the rectangular cardboard box for hamburg and the Crispy potato fries with red box and place them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870140, "episode": 140, "camera": "center66", "instruction": "Use the right arm to put the can with shiny smooth surface in the medium-sized basket with perforated texture; the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800115, "episode": 115, "camera": "center66", "instruction": "Pick up the brown bottle from the table head-up."}
+{"task": "beat_block_hammer", "seed": 6810125, "episode": 125, "camera": "center66", "instruction": "Grab the silver hammer head and claw and strike the block"}
+{"task": "click_bell", "seed": 6820103, "episode": 103, "camera": "center66", "instruction": "Click the top center of the smooth metal bell."}
+{"task": "dump_bin_bigbin", "seed": 6830272, "episode": 272, "camera": "center66_wide60", "instruction": "Pick up the compact tabletop trashbin and pour it."}
+{"task": "lift_pot", "seed": 6850272, "episode": 272, "camera": "center66", "instruction": "Grab the dark gray cooking kitchenpot with both arms."}
+{"task": "move_playingcard_away", "seed": 6840097, "episode": 97, "camera": "center66", "instruction": "Lift the rectangular playingcards pack from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860107, "episode": 107, "camera": "center66", "instruction": "Use both arms to place the cardboard hamburg container and the Golden fries in red carton box on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870141, "episode": 141, "camera": "center66", "instruction": "Use the right arm to pick up the lightweight cylindrical metal can, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800116, "episode": 116, "camera": "center66", "instruction": "Pick up the green plastic bottle with ridged bottom using the left arm in an upright position"}
+{"task": "beat_block_hammer", "seed": 6810126, "episode": 126, "camera": "center66", "instruction": "Use the right arm to grab the hammer with black handle, beat the block."}
+{"task": "click_bell", "seed": 6820104, "episode": 104, "camera": "center66", "instruction": "Click the blue bell with glossy finish's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830273, "episode": 273, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour the balls."}
+{"task": "lift_pot", "seed": 6850275, "episode": 275, "camera": "center66", "instruction": "Use both arms to lift the dark gray cooking kitchenpot"}
+{"task": "move_playingcard_away", "seed": 6840098, "episode": 98, "camera": "center66", "instruction": "Use the right arm to grab the hard black box for card deck and relocate it."}
+{"task": "place_burger_fries", "seed": 6860108, "episode": 108, "camera": "center66", "instruction": "Pick up the cardboard hamburg box and the Golden fries in red carton box and place them on the tray for carrying items."}
+{"task": "place_can_basket", "seed": 6870142, "episode": 142, "camera": "center66", "instruction": "Pick the light brown cylindrical can, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800117, "episode": 117, "camera": "center66", "instruction": "Use the left arm to grab the plastic soda bottle"}
+{"task": "beat_block_hammer", "seed": 6810127, "episode": 127, "camera": "center66", "instruction": "Use the right arm to grab the silver hammer head and claw then beat block"}
+{"task": "click_bell", "seed": 6820105, "episode": 105, "camera": "center66", "instruction": "Click the lightweight bell with smooth surface's top center on the table."}
+{"task": "dump_bin_bigbin", "seed": 6830276, "episode": 276, "camera": "center66_wide60", "instruction": "Pick up the desktop tabletrashbin for small trash, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850276, "episode": 276, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges upward using arms."}
+{"task": "move_playingcard_away", "seed": 6840099, "episode": 99, "camera": "center66", "instruction": "Pick up the playingcards with red packaging and shift it outward."}
+{"task": "place_burger_fries", "seed": 6860109, "episode": 109, "camera": "center66", "instruction": "Pick up the rectangular cardboard box for hamburg and the hand-sized fries container together, then drop on the green tray"}
+{"task": "place_can_basket", "seed": 6870143, "episode": 143, "camera": "center66", "instruction": "Grab the metal can fits easily in hand and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800118, "episode": 118, "camera": "center66", "instruction": "Grab the brown bottle on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810129, "episode": 129, "camera": "center66", "instruction": "Use the left arm to grab the hammer with claw and smooth head, beat the block."}
+{"task": "click_bell", "seed": 6820106, "episode": 106, "camera": "center66", "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830283, "episode": 283, "camera": "center66_wide60", "instruction": "Take the small bin for table waste and empty into big bin"}
+{"task": "lift_pot", "seed": 6850283, "episode": 283, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot with both arms"}
+{"task": "move_playingcard_away", "seed": 6840100, "episode": 100, "camera": "center66", "instruction": "Grab the small packet of playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860110, "episode": 110, "camera": "center66", "instruction": "Use both arms to place the hamburg with light brown top and the hand-sized fries container on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870144, "episode": 144, "camera": "center66", "instruction": "Use the left arm to put the small red soda can in the basket with rounded edges; the other arm lifts the basket with rounded edges."}
+{"task": "adjust_bottle", "seed": 6800119, "episode": 119, "camera": "center66", "instruction": "Pick up the plastic soda bottle using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810130, "episode": 130, "camera": "center66", "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block."}
+{"task": "click_bell", "seed": 6820107, "episode": 107, "camera": "center66", "instruction": "Use the left arm to press the bell with raised round top's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830285, "episode": 285, "camera": "center66_wide60", "instruction": "Pick up the small bin for table waste and pour it."}
+{"task": "lift_pot", "seed": 6850285, "episode": 285, "camera": "center66", "instruction": "Lift the dark gray cooking kitchenpot using both arms"}
+{"task": "move_playingcard_away", "seed": 6840101, "episode": 101, "camera": "center66", "instruction": "Use the right arm to grab the black box with smooth surface and relocate it."}
+{"task": "place_burger_fries", "seed": 6860111, "episode": 111, "camera": "center66", "instruction": "Grab the hamburg with white sides and the Crispy potato fries with red box together, setting them on the smooth green tray."}
+{"task": "place_can_basket", "seed": 6870145, "episode": 145, "camera": "center66", "instruction": "Grab the red can with white top, drop it into the yellow basket with open slots, lift the yellow basket with open slots with another arm."}
+{"task": "adjust_bottle", "seed": 6800120, "episode": 120, "camera": "center66", "instruction": "Grab the green bottle from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810131, "episode": 131, "camera": "center66", "instruction": "Use the left arm to grab the hammer with black handle then beat block"}
+{"task": "click_bell", "seed": 6820108, "episode": 108, "camera": "center66", "instruction": "Use the left arm to press the palm-sized bell's top center."}
+{"task": "dump_bin_bigbin", "seed": 6830292, "episode": 292, "camera": "center66_wide60", "instruction": "Lift the tabletrashbin made of plastic and empty it."}
+{"task": "lift_pot", "seed": 6850286, "episode": 286, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840102, "episode": 102, "camera": "center66", "instruction": "Lift the rectangular playingcards pack from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860112, "episode": 112, "camera": "center66", "instruction": "Use both arms to grab the golden brown food within wrapper and the golden fries in red holder and set them on the medium flat tray."}
+{"task": "place_can_basket", "seed": 6870146, "episode": 146, "camera": "center66", "instruction": "Use the right arm to pick up the light brown cylindrical can, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture."}
+{"task": "adjust_bottle", "seed": 6800121, "episode": 121, "camera": "center66", "instruction": "Grab the green bottle with white label from the table with the right arm"}
+{"task": "beat_block_hammer", "seed": 6810132, "episode": 132, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block."}
+{"task": "click_bell", "seed": 6820109, "episode": 109, "camera": "center66", "instruction": "Find the smooth metal bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830294, "episode": 294, "camera": "center66_wide60", "instruction": "Grab the tabletrashbin for tabletop use and pour the balls."}
+{"task": "lift_pot", "seed": 6850299, "episode": 299, "camera": "center66", "instruction": "Lift the kitchenpot with two side handles with both arms"}
+{"task": "move_playingcard_away", "seed": 6840104, "episode": 104, "camera": "center66", "instruction": "Use the right arm to grab the black box with smooth surface and relocate it."}
+{"task": "place_burger_fries", "seed": 6860113, "episode": 113, "camera": "center66", "instruction": "Pick the hamburg with light brown top and the hand-sized fries container, then place them on the medium-sized tray with rounded corners."}
+{"task": "place_can_basket", "seed": 6870147, "episode": 147, "camera": "center66", "instruction": "Grab the small aluminum can, drop it into the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture with another arm."}
+{"task": "adjust_bottle", "seed": 6800123, "episode": 123, "camera": "center66", "instruction": "Pick up the green bottle with white label using the correct arm"}
+{"task": "beat_block_hammer", "seed": 6810133, "episode": 133, "camera": "center66", "instruction": "Use the left arm to pick up the silver hammer head and claw."}
+{"task": "click_bell", "seed": 6820110, "episode": 110, "camera": "center66", "instruction": "Click the top center of the bell with raised round top."}
+{"task": "dump_bin_bigbin", "seed": 6830296, "episode": 296, "camera": "center66_wide60", "instruction": "Grab the rectangular light gray trash bin and pour balls."}
+{"task": "lift_pot", "seed": 6850301, "episode": 301, "camera": "center66", "instruction": "Lift the gray kitchenpot with rounded edges using both arms"}
+{"task": "move_playingcard_away", "seed": 6840106, "episode": 106, "camera": "center66", "instruction": "Pick up the small box for playingcards and move it outward."}
+{"task": "place_burger_fries", "seed": 6860114, "episode": 114, "camera": "center66", "instruction": "Pick up the golden brown hamburg and the golden fries in red holder together, then drop on the medium green tray for carrying"}
+{"task": "place_can_basket", "seed": 6870148, "episode": 148, "camera": "center66", "instruction": "Grab the can with shiny smooth surface, drop it in the medium basket with smooth texture, and lift the medium basket with smooth texture."}
+{"task": "adjust_bottle", "seed": 6800124, "episode": 124, "camera": "center66", "instruction": "Grab the bottle with red screw cap on the table and raise it."}
+{"task": "beat_block_hammer", "seed": 6810135, "episode": 135, "camera": "center66", "instruction": "Use the left arm to pick up the silver hammer head and claw."}
+{"task": "click_bell", "seed": 6820111, "episode": 111, "camera": "center66", "instruction": "Find the palm-sized bell and click its top center."}
+{"task": "dump_bin_bigbin", "seed": 6830297, "episode": 297, "camera": "center66_wide60", "instruction": "Grab the smooth plastic tabletrashbin and pour the balls."}
+{"task": "lift_pot", "seed": 6850305, "episode": 305, "camera": "center66", "instruction": "Grab the kitchenpot with two side handles with both arms."}
+{"task": "move_playingcard_away", "seed": 6840107, "episode": 107, "camera": "center66", "instruction": "Grab the black box with smooth surface and move it off the table."}
+{"task": "place_burger_fries", "seed": 6860117, "episode": 117, "camera": "center66", "instruction": "Grab the hamburg pack with printed details and the Crispy potato fries with red box, then set them on the rectangular tray with rounded edges"}
+{"task": "place_can_basket", "seed": 6870149, "episode": 149, "camera": "center66", "instruction": "Pick up the cylindrical brown drink can with white markings, place it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800125, "episode": 125, "camera": "center66", "instruction": "Grab the plastic soda bottle from the table with the left arm"}
+{"task": "beat_block_hammer", "seed": 6810136, "episode": 136, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and beat the block"}
+{"task": "click_bell", "seed": 6820112, "episode": 112, "camera": "center66", "instruction": "Click the top center of the lightweight bell with smooth surface."}
+{"task": "dump_bin_bigbin", "seed": 6830299, "episode": 299, "camera": "center66_wide60", "instruction": "Pick up the lightweight round tabletop trashbin, pour balls into the bin."}
+{"task": "lift_pot", "seed": 6850309, "episode": 309, "camera": "center66", "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840109, "episode": 109, "camera": "center66", "instruction": "Lift the rectangular playingcards pack from the table and shift it."}
+{"task": "place_burger_fries", "seed": 6860118, "episode": 118, "camera": "center66", "instruction": "Use both arms to grab the golden brown hamburg and the golden fries in red holder and set them on the medium beige plastic tray."}
+{"task": "place_can_basket", "seed": 6870152, "episode": 152, "camera": "center66", "instruction": "Use the left arm to pick up the palm-sized red metal Coca-Cola can, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips."}
+{"task": "adjust_bottle", "seed": 6800127, "episode": 127, "camera": "center66", "instruction": "Use the left arm to grab the brown bottle upright"}
+{"task": "beat_block_hammer", "seed": 6810137, "episode": 137, "camera": "center66", "instruction": "Grab the hammer with claw and smooth head and hit the block."}
+{"task": "click_bell", "seed": 6820114, "episode": 114, "camera": "center66", "instruction": "Click the top center of the bell with raised round top."}
+{"task": "dump_bin_bigbin", "seed": 6830301, "episode": 301, "camera": "center66_wide60", "instruction": "Grab the plastic tiny trashbin for tables and pour into big bin"}
+{"task": "lift_pot", "seed": 6850312, "episode": 312, "camera": "center66", "instruction": "Hold the kitchenpot with two side handles firmly and lift it"}
+{"task": "move_playingcard_away", "seed": 6840110, "episode": 110, "camera": "center66", "instruction": "Pick up the playingcards with red packaging and move it outward."}
+{"task": "place_burger_fries", "seed": 6860121, "episode": 121, "camera": "center66", "instruction": "Pick the golden brown food within wrapper and the hand-sized fries container, place them on the medium beige plastic tray."}
+{"task": "place_can_basket", "seed": 6870153, "episode": 153, "camera": "center66", "instruction": "Grab the metal can fits easily in hand and put it in the medium basket with smooth texture, then lift the medium basket with smooth texture."}

@@ -1,0 +1,2 @@
+*.glb binary
+third_party/nvdiffrast/*.diff -text -whitespace

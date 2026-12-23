@@ -1,0 +1,82 @@
+output_dir: ???
+batch_size: 42
+num_workers: 4
+lr_scheduler_type: cosine
+learning_rate: 0.0001
+num_epochs: 5
+max_steps: null
+log_every: 1
+save_every: 0
+eval_every: 0
+eval_num_inference_steps: 10
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: null
+wandb:
+  enabled: false
+data:
+  train:
+    _target_: mira_action.datasets.robotwin_indexed_ccm.IndexedRoboTwinRGBCCMDataset
+    index_files:
+      clean: ???
+    tasks:
+    - adjust_bottle
+    - beat_block_hammer
+    - click_bell
+    - dump_bin_bigbin
+    - lift_pot
+    - move_playingcard_away
+    - place_burger_fries
+    - place_can_basket
+    cameras:
+    - head_camera
+    - left_camera
+    - right_camera
+    num_frames: 9
+    frame_stride: 4
+    window_stride: 1
+    pad_tail: true
+    video_size:
+    - 384
+    - 320
+    embodiment: aloha-agilex
+  val: null
+model:
+  _target_: mira_action.models.wan22.openwam_init.create_openwam_wan22_model
+  tokenizer_max_len: 128
+  train_shift: 5.0
+  infer_shift: 5.0
+  num_train_timesteps: 1000
+  dit_config:
+    patch_size:
+    - 1
+    - 2
+    - 2
+    in_dim: 48
+    hidden_dim: 3072
+    ffn_dim: 14336
+    freq_dim: 256
+    text_dim: 4096
+    out_dim: 48
+    num_heads: 24
+    attn_head_dim: 128
+    num_layers: 30
+    eps: 1.0e-06
+    seperated_timestep: true
+    fuse_vae_embedding_in_latents: true
+    use_gradient_checkpointing: true
+    video_attention_mask_mode: bidirectional
+    ccm_mode: ccm_joint
+    modality_embedding_std: 0.02
+  checkpoint_path: ???
+  tokenizer_path: ???
+checkpoint_every_epoch: true
+eval_every_epoch: true
+fsdp: true
+fsdp_sharding_strategy: HYBRID_SHARD
+fsdp_wrap_class: DiTBlock
+enable_cudnn_sdp: false
+checkpoint_state_final_only: true
