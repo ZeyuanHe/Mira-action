@@ -2,6 +2,14 @@
 
 This is the official implementation of **Mira Action: Canonical Visual Action Maps for Robotic World Models**.
 
+<div align="center">
+
+[![Paper](https://img.shields.io/badge/Paper-2612.36781-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2612.36781)
+[![Project Page](https://img.shields.io/badge/Project-Page-007EC6?logo=googlechrome&logoColor=white)](https://vast-eden.ai/?p=mira-action)
+[![Hugging Face Weights](https://img.shields.io/badge/Hugging%20Face-Weights-FFCA28?logo=huggingface)](https://huggingface.co/ZeyuanHE/Mira-Action)
+
+</div>
+
 ## Environment
 
 Follow these steps to set up the environment from the repository root.
